@@ -1,0 +1,1365 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kết quả & thống kê XSMB</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#172739;font:14px Arial,sans-serif}header{background:#132e43;color:white}main,.bar{max-width:1630px;margin:auto;padding:18px 3%}.bar,.tools,.title,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}h1,h2,p{margin:0}h1{font-size:21px}h2{font-size:17px}#period{font-size:14px;color:#d2e1e7;margin-left:auto}#db{font:bold 20px monospace;background:#ffe267;color:#152538;padding:6px 12px;border-radius:5px;letter-spacing:2px}button,input,select,label{font:inherit;padding:9px 13px;border:1px solid #c7d1da;background:white;color:#213e51;border-radius:6px;cursor:pointer}button:hover,label:hover{background:#dcf0ff}nav{gap:6px;margin-bottom:14px}button.active{background:#15624f;color:white;border-color:#15624f}.tools{margin-bottom:17px}input{width:255px;max-width:100%;cursor:text}#note{font-size:13px;color:#456078;line-height:1.6}.grid{display:grid;grid-template-columns:1fr 1fr 1.08fr;gap:14px;align-items:start}section{min-width:0;background:white;border:1px solid #bfcbd3;border-radius:8px;overflow:hidden;margin-bottom:15px}.title{padding:12px;background:var(--color);justify-content:space-between}.title small{font-weight:600}.scroll{overflow:auto;max-height:72vh}table{width:100%;border-collapse:separate;border-spacing:0;font-variant-numeric:tabular-nums}th,td{text-align:center;border-right:1px solid #c4cdd3;border-bottom:1px solid #c4cdd3;padding:7px 6px;white-space:nowrap}th{position:sticky;top:0;background:#f0f4f7;z-index:1;font-size:12px;color:#304459}td:first-child{font-weight:700;background:var(--color);position:sticky;left:0}th:first-child{left:0;z-index:2}td.nums{text-align:left;white-space:normal;line-height:1.6;font:14px/1.55 monospace;min-width:143px}td.name{text-align:left;white-space:normal;min-width:140px;max-width:280px}.hot{background:#ffeb68;font-weight:bold}.dup{background:#95ddf9}mark{background:#174965;color:white;border-radius:3px;padding:2px}tr:hover td{box-shadow:inset 0 0 0 100px #2d689411}.wide td{padding:9px}.wide .nums{min-width:245px}footer{color:#506379;padding-bottom:22px;line-height:1.6}.bar label{color:white;background:transparent;border-color:#688296}.bar label:hover{background:#26475d}#msg{color:#ffdb8f}summary{cursor:pointer}details{margin:10px 0}.empty{padding:16px}#clear{padding:8px} @media(max-width:1150px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:780px){.grid{display:block}.bar,.tools{gap:8px}#period{margin-left:0}h1{width:100%}main{padding:14px 9px}td,th{padding:6px 4px}button,select,label{padding:8px}input{width:205px}nav{flex-wrap:nowrap;overflow:auto}nav button{white-space:nowrap}.scroll{max-height:65vh}}
+.sub{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 13px}.sub button{font-size:13px;padding:8px 10px}.sub .sel{background:#133951;color:white}.wide td.name{min-width:210px;line-height:1.55}.wide td:first-child{max-width:230px;white-space:normal;min-width:100px}</style><style>body td,body td.name{height:32px!important;white-space:nowrap!important;max-width:none!important;padding:3px 9px!important}body td.multi{background:#b9eacd!important}.scroll{overflow:auto}tbody tr:hover td{box-shadow:inset 0 0 0 1px #188397}</style>
+<style>header,.cap{background:linear-gradient(115deg,#102a48,#1e569b);color:white}.bar{padding-block:12px}body{background:#f2f4f8;font-size:13px}main{padding-top:12px}nav{border-bottom:2px solid #1e569b;padding-bottom:9px}nav button{font-weight:bold;color:#14365d}nav button.active,#try15 button{background:#1e569b;color:white;border-color:#1e569b}.home{display:grid;grid-template-columns:1.18fr 1fr;gap:16px;align-items:start;max-width:1320px;margin:auto}.home>*{min-width:0}.cap,.strip{display:flex;align-items:center;justify-content:space-between;gap:5px;padding:10px 14px;min-height:46px}.cap select{padding:5px;font-weight:bold}.award{display:grid;grid-template-columns:18% 1fr;align-items:stretch;border-bottom:1px solid #b5c9e2}.award:nth-child(odd){background:#eff6ff}.award label{display:grid;place-items:center;background:#e2edfb;border:none;border-right:1px solid #b5c9e2;border-radius:0;color:#14365d;font-weight:bold;cursor:default;padding:4px}.award div{display:grid;grid-template-columns:repeat(var(--n),1fr);text-align:center;align-items:center}.award b{font:bold clamp(18px,2vw,29px)/1.1 Arial;padding:11px 0;letter-spacing:1px}.award:nth-child(2) b{font-size:36px;color:#bd1010;letter-spacing:4px}.award:nth-child(9) b{color:#bd1010}.strip{background:#e7f1ff;justify-content:center;font-weight:bold;color:#14365d}.lookup{padding:14px;line-height:1.55}.lookup form{display:flex;gap:6px;margin:10px 0}.lookup input{flex:1;min-width:0}#out15{background:#eaf5e2;color:#204711;padding:9px;font-weight:bold}.fold{display:block;background:transparent;border:0;padding:3px;text-align:left;color:#14365d;font-weight:bold;white-space:nowrap}.fold span{display:inline-block;font-size:11px;color:#194c90;margin-right:5px}.fold[aria-expanded=true] span{transform:rotate(90deg)}body tr.extra td:first-child{background:#f1f7ff!important;position:static;padding:0!important}.extra div{position:sticky;left:0;display:flex;align-items:center;flex-wrap:wrap;gap:5px;width:min(100%,84vw,740px);padding:10px}.extra b{background:white;border:1px solid #adc3df;padding:4px 6px;border-radius:4px;font: bold 14px monospace}.extra b.hit{background:#ffe267}#all15{border:none;background:#edf5ff;color:#194c90;font-weight:bold;width:100%;padding:12px}.home th,.wide th{background:#145366;color:white;padding:9px}.home td:first-child{background:#edf5ff}body .scroll{max-width:100%}body th{min-width:36px}body .tools[hidden]{display:none}.wide td:first-child .fold,.home td:first-child .fold{white-space:normal;max-width:320px}.home td:first-child{width:60%}@media(max-width:900px){.home{grid-template-columns:100%}.award b{font-size:21px}.bar{gap:6px}nav{gap:4px}nav button{padding:8px}.wide td:first-child .fold,.home td:first-child .fold{max-width:38vw}.award label{font-size:12px}h1{font-size:17px}.strip{font-size:11px}.cap h2{font-size:15px}}
+</style><style>.sheet16 p{padding:10px;color:#254768}.sheet16 th{background:#1e569b;color:white;padding:8px 3px}.sheet16 td{background:white}.sheet16 tr:nth-child(even) td{background:#edf4ff}.sheet16 small,.sheet16 strong{display:block;line-height:1.35}.sheet16 td small:first-child{color:#1459ad;font-weight:bold}.sheet16 td strong{font-size:16px}.sheet16 td.miss{background:#fff200!important;color:#b00000;font-weight:bold}.sheet16 td.pair16{background:#bdd7ee!important}.sheet16 .fold{margin:auto}.sheet16 td.tail{background:#e2e7ed!important}.digits16 td:not(:first-child){position:relative;font-size:13px}.digits16 th{min-width:29px;font-size:11px}.digits16 td sup{position:absolute;right:2px;top:1px;color:#cc0000;font-size:9px}.sheet16 .scroll{max-height:69vh}.sheet16 td:first-child{background:#d8e8fc!important;z-index:1}.sheet16 th{z-index:2}.sheet16 th:first-child{z-index:3}</style><style>.group17>p{padding:10px 14px;color:#435a71;line-height:1.45}.cards17{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(275px,100%),1fr));align-items:start;gap:8px;padding:0 12px 12px}.card17{background:var(--tint);border:1px solid #adc3df;border-radius:6px;overflow:hidden;min-width:0}.card17>div{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:5px;padding:8px}.card17 strong{color:#932525;font-size:13px}.card17 small{display:block;margin-top:4px;color:#214260;font-size:12px}.card17 span{font:bold 11px Arial;color:#226434;padding:5px;background:#ffffffc9;border-radius:4px}.card17 button{font:bold 12px Arial;padding:6px;color:#104e92;background:#f9fbff;border:1px solid #759ecc}.card17 p{border-top:1px dashed #9cbce2;background:#ffffffcb;padding:8px;line-height:1.65;font-size:13px}.card17.amber17{background:#ffebbb;border-color:#d59017}.card17.red17{background:#ffe2df;border-color:#d86257}.red17 span{color:#a61c14}.amber17 span{color:#904900}.fold span{font-size:10px;transform:none!important;color:#115593;background:#eaf3ff;border:1px solid #9cbce2;padding:3px;border-radius:3px}
+</style><style>body tr.extra td div{display:block;text-align:left;width:min(84vw,900px);white-space:normal;font-weight:400}.plain18{margin-left:10px;user-select:text;white-space:normal;line-height:1.7}.tot18{font-weight:700;cursor:help}.card17 p{user-select:text}</style><header><div class=bar><h1>Kết quả & thống kê XSMB</h1><span id=period></span><span id=db></span><label>Nhập CSV<input type=file hidden id=file accept=".csv"></label><span id=msg></span></div></header>
+<main><nav id=nav></nav><div class=tools id=tools><input id=q placeholder="Tìm số 00–99 hoặc tên dàn" aria-label="Tìm số hoặc tên"><button id=clear>Xóa lọc</button><select id=sort aria-label="Sắp xếp"><option value="0">Mặc định</option><option value="1">Gan cao trước</option><option value="2">Max cao trước</option></select><span id=note>Vàng · Gan ≥ 15 kỳ &nbsp; | &nbsp; Xanh · Từ 2 nguồn</span></div><div id=view></div>
+<footer>Kết quả theo tuần hiển thị 100 tuần. Bảng 27 số hiển thị 100 ngày. Ngày chưa về tính theo lịch. <b>Gan</b> là số kỳ có kết quả kể từ lần khớp gần nhất. Các nguồn trùng có thể dùng cùng dữ liệu. Thống kê lịch sử không dự báo kỳ tới.
+<details><summary>Cách cập nhật từ Google Sheets</summary>Mở trang KET_QUA, chọn Tệp → Tải xuống → CSV. Nhấn Nhập CSV và chọn tệp vừa tải. Dữ liệu mới được lưu riêng trên trình duyệt này. Web không tự đồng bộ với Google Sheets.</details><button id=reset>Trở về dữ liệu ban đầu</button></footer></main>
+<script>const cfg6={"sum": [54, 72, 85, 78, 63, 59, 69, 55, 68, 92], "pair": [39, 28, 28, 23, 41], "touch": {"0": 40, "1": 41, "2": 50, "3": 33, "4": 41, "5": 50, "6": 35, "7": 36, "8": 43, "9": 43}, "bo": {"02": 63, "01": 65, "03": 100, "04": 88, "12": 83, "13": 83, "14": 76, "23": 100, "24": 79, "34": 82, "11": 149, "00": 126, "22": 142, "33": 162, "44": 134}, "groups": {"11,31,51,71,91": [122, ["AY2"]], "03,23,43,63,83": [124, ["BO2", "AY15"]], "00,01,02,03,05,08,09,10,11,14,15,16,17,19,20,21,22,24,27,29,30,31,32,33,34,36,38,39,40,41,42,43,44,45,48,49,50,51,52,54,55,56,57,59,61,62,63,64,65,67,68,71,72,73,74,75,76,77,78,81,82,84,85,86,87,88,89,90,91,92,93,96,97,99": [0, ["BJ2"]], "13,33,53,73,93": [172, ["AY3"]], "01,21,41,61,81": [195, ["BO3", "AY16"]], "15,35,55,75,95": [160, ["AY11"]], "05,25,45,65,85": [134, ["BO11", "AY17"]], "17,37,57,77,97": [99, ["AY12"]], "19,39,59,79,99": [110, ["AY13"]], "10,30,50,70,90": [115, ["AY20", "BO23"]], "12,32,52,72,92": [144, ["AY21", "BO24"]], "07,27,47,67,87": [192, ["BO21"]], "14,34,54,74,94": [137, ["AY22", "BO25"]], "09,29,49,69,89": [104, ["BO22"]], "16,36,56,76,96": [113, ["AY23", "BO26"]], "18,38,58,78,98": [186, ["AY24", "BO27"]], "11,13,15,17,19": [118, ["AY25", "BO28"]], "31,33,35,37,39": [111, ["AY26", "BO29"]], "51,53,55,57,59": [155, ["AY27", "BO30"]], "71,73,75,77,79": [101, ["AY28", "BO31"]], "04,06,07,12,13,18,23,25,26,28,35,37,46,47,53,58,60,66,69,70,79,80,83,94,95,98": [0, ["BJ28"]], "91,93,95,97,99": [106, ["AY29", "BO32"]], "00,02,04,06,08": [98, ["AY30", "BO33"]], "20,22,24,26,28": [149, ["AY31", "BO34"]], "01,02,03,05,08,10,11,14,15,16,17,18,19,21,22,24,28,29,30,31,32,33,35,38,40,41,44,45,48,50,53,55,58,59,65,67,69,70,71,75,79,80,83,84,88,89,91,92,93,94": [0, ["BB31"]], "00,04,06,07,09,12,13,20,23,25,26,27,34,36,37,39,42,43,46,47,49,51,52,54,56,57,60,61,62,63,64,66,68,72,73,74,76,77,78,81,82,85,86,87,90,95,96,97,98,99": [0, ["BG31"]], "40,42,44,46,48": [140, ["AY32", "BO35"]], "60,62,64,66,68": [138, ["AY33", "BO36"]], "80,82,84,86,88": [138, ["AY34", "BO37"]], "06,07,08,09,16,17,18,19,23,24,25,26,33,34,35,36,56,57,58,59,66,67,68,69,73,74,75,76,83,84,85,86": [21, ["BJ40"]], "03,05,07,13,15,17,23,25,27,33,35,37,43,45,47,53,55,57,63,65,67,73,75,77,83,85,87,93,95,97": [19, ["BQ40"]]}};
+
+let globalData = null;
+
+function parseVNDate(str) {
+  const [d, m, y] = str.split('/').map(Number);
+  return new Date(y, m - 1, d);
+}
+function formatVNDate(dt) {
+  return `${String(dt.getDate()).padStart(2, '0')}/${String(dt.getMonth() + 1).padStart(2, '0')}/${dt.getFullYear()}`;
+}
+function formatShortDate(dt) {
+  return `${String(dt.getDate()).padStart(2, '0')}/${String(dt.getMonth() + 1).padStart(2, '0')}`;
+}
+function getWeekdayName(dt) {
+  return ["Chủ Nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"][dt.getDay()];
+}
+function sumLast2(numStr) {
+  if (!numStr || numStr.length < 2) return null;
+  return (parseInt(numStr[numStr.length - 2], 10) + parseInt(numStr[numStr.length - 1], 10)) % 10;
+}
+function canForm2Digit(fiveDigits, target2) {
+  if (!fiveDigits || fiveDigits.length < 5 || !target2 || target2.length < 2) return false;
+  for (let i = 0; i < 5; i++) {
+    for (let j = 0; j < 5; j++) {
+      if (i !== j && (fiveDigits[i] + fiveDigits[j]) === target2) return true;
+    }
+  }
+  return false;
+}
+
+
+/* ===================== CHUẨN HÓA DỮ LIỆU (giống update_xsmb.py) ===================== */
+const _dayIdxCache = new WeakMap();
+function buildDayIndex(allWeeks) {
+  let c = _dayIdxCache.get(allWeeks);
+  if (c) return c;
+  const map = new Map(); let latest = null;
+  allWeeks.forEach(wk => {
+    for (let d = 0; d < 7; d++) {
+      const v = wk.nums[d];
+      if (v && FIVE_RE.test(v)) {
+        const dt = new Date(wk.mDt); dt.setDate(wk.mDt.getDate() + d);
+        map.set(formatVNDate(dt), v);
+        if (!latest || dt > latest) latest = dt;
+      }
+    }
+  });
+  c = { map, latest };
+  _dayIdxCache.set(allWeeks, c);
+  return c;
+}
+
+/* 7 ngày liên tiếp NGAY SAU ngày (wIdx,dIdx): từ D+1 đến D+7.
+   hasFull7 = cả 7 ngày đó đã trôi qua (D+7 <= ngày mới nhất có KQ). Ngày nghỉ quay (Tết) không có số thì bỏ qua. */
+function getNext7ConsecutiveDaysStats(allWeeks, wIdx, dIdx) {
+  const { map, latest } = buildDayIndex(allWeeks);
+  const sumsSet = new Set(), chamSet = new Set(), daysDetail = [];
+  const base = new Date(allWeeks[wIdx].mDt); base.setDate(base.getDate() + dIdx);
+  const end = new Date(base); end.setDate(base.getDate() + 7);
+  const hasFull7 = !!latest && end <= latest;
+  for (let k = 1; k <= 7; k++) {
+    const dt = new Date(base); dt.setDate(base.getDate() + k);
+    if (!latest || dt > latest) break;
+    const num = map.get(formatVNDate(dt));
+    if (!num) continue;
+    const d1 = parseInt(num[3], 10), d2 = parseInt(num[4], 10), s = (d1 + d2) % 10;
+    sumsSet.add(s); chamSet.add(d1); chamSet.add(d2);
+    daysDetail.push(`${formatShortDate(dt)}:${num.slice(-2)}(T${s})`);
+  }
+  return { count: daysDetail.length, hasFull7, sumsSet, chamSet, daysDetail };
+}
+
+
+/* Giải phụ lấy theo NGÀY từ data.daily_aux (do update_xsmb.py tự bù toàn bộ lịch sử). */
+function auxOfDay(mDt, offset) {
+  const dt = new Date(mDt); dt.setDate(mDt.getDate() + offset);
+  const m = (typeof globalData !== "undefined" && globalData && globalData.daily_aux) || {};
+  const r = m[formatVNDate(dt)];
+  return (r && typeof r.g1 === "string" && r.g1.length >= 5 && Array.isArray(r.g7)) ? r : null;
+}
+function auxCols(wk) {
+  const out = {};
+  const mon = auxOfDay(wk.mDt, 0), sat = auxOfDay(wk.mDt, 5), sun = auxOfDay(wk.mDt, 6);
+  const dg = (s, i) => parseInt(s[i], 10);
+  if (mon && wk.nums[0]) {
+    if (mon.g7[3] && mon.g7[3].length >= 2) out.c_g74 = String((dg(mon.g7[3], 0) + dg(mon.g7[3], 1)) % 10);
+    out.d_g1 = String((dg(mon.g1, 3) + dg(mon.g1, 4)) % 10);
+    out.e_bg1 = mon.g1[1];
+  }
+  if (sat && wk.nums[5]) {
+    out.ar_bg1t7 = sat.g1[1];
+    if (sat.g7[0] && sat.g7[3] && sat.g7[0].length >= 2 && sat.g7[3].length >= 2)
+      out.as_g71_g74 = String((dg(sat.g7[0], 1) + dg(sat.g7[3], 0)) % 10);
+  }
+  if (sun && wk.nums[6]) out.g1cn = String((dg(sun.g1, 0) + dg(sun.g1, 1)) % 10);
+  return out;
+}
+
+function getAllHistoricalGDB(allWeeks) {
+  const list = [];
+  for (let w = allWeeks.length - 1; w >= 0; w--) {
+    const wk = allWeeks[w];
+    for (let d = 0; d < 7; d++) {
+      const val = wk.nums[d];
+      if (val && val.length >= 2) {
+        const dt = new Date(wk.mDt);
+        dt.setDate(wk.mDt.getDate() + d);
+        list.push({ date: formatVNDate(dt), db: val, de: val.slice(-2) });
+      }
+    }
+  }
+  return list;
+}
+
+function computeDanStats(histGDB, targetSet) {
+  // histGDB: chỉ gồm các ngày CÓ kết quả (ngày trống không được đếm), thứ tự cũ -> mới.
+  let curStreak = 0, maxClosedStreak = 0, seenFirstHit = false;
+  let lastHitDate = "Chưa thấy", lastHitDe = "--", hits = 0;
+  for (let i = 0; i < histGDB.length; i++) {
+    const item = histGDB[i];
+    if (!item || !item.de || !/^\d{2}$/.test(item.de)) continue;
+    if (targetSet.has(item.de)) {
+      // Max thực tế = chu kỳ ĐÃ VỀ (mốc về trước -> lần về sau). Đoạn gan đầu lịch sử (chưa có mốc mở)
+      // và chuỗi gan hiện tại (chưa về) KHÔNG được tính.
+      if (seenFirstHit && curStreak > maxClosedStreak) maxClosedStreak = curStreak;
+      seenFirstHit = true;
+      curStreak = 0;
+      lastHitDate = item.date;
+      lastHitDe = item.de;
+      hits++;
+    } else {
+      curStreak++;
+    }
+  }
+  return { daysSince: curStreak, lastHitDate, lastHitDe, maxObserved: maxClosedStreak, hits };
+}
+
+/* Đánh giá 1 dàn: Max hiệu lực = max(Max chuẩn/tham chiếu, Max thực tế của các chu kỳ đã về).
+   Chuỗi gan hiện tại KHÔNG bao giờ làm tăng Max. level: hit | max | watch | normal */
+const WATCH_RATIO = 0.72;
+function evaluateDan(histGDB, nums, referenceMax) {
+  const st = computeDanStats(histGDB, new Set(nums));
+  const ref = Number(referenceMax) || 0;
+  const effMax = Math.max(ref, st.maxObserved);
+  const gan = st.daysSince;
+  let level = "normal";
+  if (gan === 0) level = "hit";
+  else if (effMax > 0 && gan >= effMax) level = "max";
+  else if (effMax > 0 && gan >= Math.floor(effMax * WATCH_RATIO)) level = "watch";
+  return { ...st, gan, ref, effMax, level, over: effMax > 0 ? Math.max(0, gan - effMax) : 0 };
+}
+const DAN_LEVEL = {
+  hit:    { cls: "bg-green",     badge: "st-hit",    text: "Vừa về" },
+  max:    { cls: "bg-red-alert", badge: "st-max",    text: "Chạm/Vượt Max!" },
+  watch:  { cls: "bg-yellow",    badge: "st-watch",  text: "Sắp chạm Max" },
+  normal: { cls: "",             badge: "st-normal", text: "Đang theo dõi" }
+};
+
+/* Ghép 2 số ĐB→G3-6 đối chiếu 2 số cuối GĐB NGÀY HÔM SAU (đúng ngày lịch liền kề). */
+function buildGhepRows(dailyRaw) {
+  const daily = dailyRaw.filter(e => e.prizes.length >= 10);
+  const byDate = new Map(daily.map(e => [e.date, e]));
+  const streaks = Array(10).fill(0), rows = [];
+  daily.forEach((row, i) => {
+    const dt = parseVNDate(row.date); const nx = new Date(dt); nx.setDate(dt.getDate() + 1);
+    const nextRec = byDate.get(formatVNDate(nx));
+    const prizes = row.prizes.slice(0, 10);
+    const isLast = i === daily.length - 1;
+    if (nextRec) {
+      const nextDb = nextRec.prizes[0], nextDe = nextDb.slice(-2);
+      const cells = prizes.map((p, idx) => {
+        if (canForm2Digit(p, nextDe)) { streaks[idx] = 0; return { p, hit: true, streak: 0 }; }
+        streaks[idx]++; return { p, hit: false, streak: streaks[idx] };
+      });
+      rows.push({ date: row.date, wd: getWeekdayName(dt), nextDb, nextDe, cells, pending: false });
+    } else {
+      rows.push({ date: row.date, wd: getWeekdayName(dt), nextDb: "", nextDe: "", pending: true, missing: !isLast,
+        cells: prizes.map((p, idx) => ({ p, hit: false, streak: streaks[idx] })) });
+    }
+  });
+  return { rows, streaks: streaks.slice() };
+}
+
+function getBoKep4SoConfigs() {
+  return [
+    { name: "Bộ 00 (4 số)", excelMax: 126, nums: ["00", "05", "50", "55"] },
+    { name: "Bộ 11 (4 số)", excelMax: 149, nums: ["11", "16", "61", "66"] },
+    { name: "Bộ 22 (4 số)", excelMax: 142, nums: ["22", "27", "72", "77"] },
+    { name: "Bộ 33 (4 số)", excelMax: 162, nums: ["33", "38", "83", "88"] },
+    { name: "Bộ 44 (4 số)", excelMax: 134, nums: ["44", "49", "94", "99"] }
+  ];
+}
+
+function getDanConfigs() {
+  const dan65 = ["00","03","04","06","09","10","11","13","14","16","19","22","23","24","26","29","30","31","32","33","34","37","38","39","40","42","43","44","45","46","48","49","50","51","52","53","54","57","59","60","63","64","65","66","67","68","69","70","71","72","73","74","75","76","81","82","84","85","86","88","89","91","96","97","99"];
+  const danDan = ["02","14","26","38","50","62","74","86","98"];
+  const danDau = ["09","21","33","45","57","69","81","93"];
+  const danTy  = ["00","12","24","36","48","60","72","84","96"];
+  const danTi  = ["05","17","29","41","53","65","77","89"];
+  const kep2   = ["00","11","22","33","44","55","66","77","88","99","05","50","16","61","27","72","38","83","49","94"];
+
+  // Tổng đề dùng cho lịch nuôi theo ngày trong tháng (từ ảnh)
+  const all100 = Array.from({ length: 100 }, (_, i) => String(i).padStart(2, '0'));
+  const tong38 = all100.filter(s => ((+s[0] + +s[1]) % 10) === 3 || ((+s[0] + +s[1]) % 10) === 8);
+  const tong49 = all100.filter(s => ((+s[0] + +s[1]) % 10) === 4 || ((+s[0] + +s[1]) % 10) === 9);
+  const tong16 = all100.filter(s => ((+s[0] + +s[1]) % 10) === 1 || ((+s[0] + +s[1]) % 10) === 6);
+
+  return [
+    // ==================== NHÓM 1: DÀN TRONG ẢNH (NUÔI THÁNG, CON GIÁP LẺ & 65 SỐ) ====================
+    { group: "Dàn trong ảnh", short: "65 số", name: "Dàn 65 số cố định", count: 65, excelMax: 12, nums: dan65 },
+    { group: "Dàn trong ảnh", short: "T3-8 (4→10)", name: "Mùng 4 nổ 44 nuôi Tổng 3-8 (từ 4→10)", count: 36, excelMax: 17, nums: tong38 },
+    { group: "Dàn trong ảnh", short: "T4-9 (8→14)", name: "Từ ngày 8–14 nuôi Tổng 4-9", count: 36, excelMax: 17, nums: tong49 },
+    { group: "Dàn trong ảnh", short: "2 Kép (15→22)", name: "Từ ngày 15–22 nuôi 2 Kép", count: 20, excelMax: 20, nums: kep2 },
+    { group: "Dàn trong ảnh", short: "T1-6 (26→hết)", name: "Từ ngày 26–hết tháng nuôi Tổng 1-6", count: 36, excelMax: 18, nums: tong16 },
+    { group: "Dàn trong ảnh", short: "Dần (9s)", name: "Con giáp: Dần (9s)", count: 9, excelMax: 45, nums: danDan },
+    { group: "Dàn trong ảnh", short: "Dậu (8s)", name: "Con giáp: Dậu (8s)", count: 8, excelMax: 50, nums: danDau },
+    { group: "Dàn trong ảnh", short: "Tý (9s)", name: "Con giáp: Tý (9s)", count: 9, excelMax: 45, nums: danTy },
+    { group: "Dàn trong ảnh", short: "Tị (8s)", name: "Con giáp: Tị (8s)", count: 8, excelMax: 50, nums: danTi },
+
+    // ==================== NHÓM 2: TOÀN BỘ 22 DÀN TỪ CHÚ THÍCH (COMMENT) CỘT T ====================
+    { group: "Chú thích Cột T", short: "T3: 24s", name: "Cột T3 (24s - Chú thích)", count: 24, excelMax: 35, nums: ["12","21","18","81","23","32","27","72","28","82","29","92","37","73","38","83","39","93","78","87","79","97","89","98"] },
+    { group: "Chú thích Cột T", short: "T5: 26s", name: "Cột T5 (26s - Chú thích)", count: 26, excelMax: 21, nums: ["00","02","09","12","14","17","24","26","33","36","38","45","48","50","57","60","62","65","72","77","81","84","86","93","96","98"] },
+    { group: "Chú thích Cột T", short: "T7: 34s Giáp", name: "Cột T7: Dần Dậu Tí Tỵ (34s)", count: 34, excelMax: 20, nums: ["00","02","05","09","12","14","17","21","24","26","29","33","36","38","41","45","48","50","53","57","60","62","65","69","72","74","77","81","84","86","89","93","96","98"] },
+    { group: "Chú thích Cột T", short: "T10: Hiệu 0,1", name: "Cột T10: Hiệu=0,=1 (30s)", count: 30, excelMax: 20, nums: ["00","11","22","33","44","55","66","77","88","99","01","10","12","21","23","32","34","43","45","54","56","65","67","76","78","87","89","98","09","90"] },
+    { group: "Chú thích Cột T", short: "T12: /3", name: "Cột T12: Chia hết cho 3 (34s)", count: 34, excelMax: 19, nums: ["00","03","06","09","12","15","18","21","24","27","30","33","36","39","42","45","48","51","54","57","60","63","66","69","72","75","78","81","84","87","90","93","96","99"] },
+    { group: "Chú thích Cột T", short: "T14: /3=2", name: "Cột T14: Chia 3 dư 2 (33s)", count: 33, excelMax: 27, nums: ["02","05","08","11","14","17","20","23","26","29","32","35","38","41","44","47","50","53","56","59","62","65","68","71","74","77","80","83","86","89","92","95","98"] },
+    { group: "Chú thích Cột T", short: "T16: /3=1", name: "Cột T16: Chia 3 dư 1 (33s)", count: 33, excelMax: 22, nums: ["01","04","07","10","13","16","19","22","25","28","31","34","37","40","43","46","49","52","55","58","61","64","67","70","73","76","79","82","85","88","91","94","97"] },
+    { group: "Chú thích Cột T", short: "T18: Dàn 0-5", name: "Cột T18: Dàn từ 0-5 (36s - Ghép chữ số 0..5)", count: 36, excelMax: 21, nums: ["00","01","02","03","04","05","10","11","12","13","14","15","20","21","22","23","24","25","30","31","32","33","34","35","40","41","42","43","44","45","50","51","52","53","54","55"] },
+    { group: "Chú thích Cột T", short: "T20: Dàn 1-6", name: "Cột T20: Dàn từ 1-6 (36s - Ghép chữ số 1..6)", count: 36, excelMax: 18, nums: ["11","12","13","14","15","16","21","22","23","24","25","26","31","32","33","34","35","36","41","42","43","44","45","46","51","52","53","54","55","56","61","62","63","64","65","66"] },
+    { group: "Chú thích Cột T", short: "T22: Dàn 2-7", name: "Cột T22: Dàn từ 2-7 (36s - Ghép chữ số 2..7)", count: 36, excelMax: 21, nums: ["22","23","24","25","26","27","32","33","34","35","36","37","42","43","44","45","46","47","52","53","54","55","56","57","62","63","64","65","66","67","72","73","74","75","76","77"] },
+    { group: "Chú thích Cột T", short: "T24: Dàn 3-8", name: "Cột T24: Dàn từ 3-8 (36s - Ghép chữ số 3..8)", count: 36, excelMax: 17, nums: ["33","34","35","36","37","38","43","44","45","46","47","48","53","54","55","56","57","58","63","64","65","66","67","68","73","74","75","76","77","78","83","84","85","86","87","88"] },
+    { group: "Chú thích Cột T", short: "T25: Dàn 4-9", name: "Cột T25: Dàn từ 4-9 (36s - Ghép chữ số 4..9)", count: 36, excelMax: 17, nums: ["44","45","46","47","48","49","54","55","56","57","58","59","64","65","66","67","68","69","74","75","76","77","78","79","84","85","86","87","88","89","94","95","96","97","98","99"] },
+    { group: "Chú thích Cột T", short: "T27: Chẵn Chẵn", name: "Cột T27: Chẵn Chẵn (25s)", count: 25, excelMax: 36, nums: ["00","22","44","66","88","02","20","04","40","06","60","08","80","24","42","26","62","28","82","46","64","48","84","68","86"] },
+    { group: "Chú thích Cột T", short: "T29: Lẻ Lẻ", name: "Cột T29: Lẻ Lẻ (25s)", count: 25, excelMax: 31, nums: ["11","33","55","77","99","13","31","15","51","17","71","19","91","35","53","37","73","39","93","57","75","59","95","79","97"] },
+    { group: "Chú thích Cột T", short: "T31: Chẵn Lẻ", name: "Cột T31: Chẵn Lẻ (25s)", count: 25, excelMax: 32, nums: ["01","03","05","07","09","21","23","25","27","29","41","43","45","47","49","61","63","65","67","69","81","83","85","87","89"] },
+    { group: "Chú thích Cột T", short: "T33: Lẻ Chẵn", name: "Cột T33: Lẻ Chẵn (25s)", count: 25, excelMax: 30, nums: ["10","12","14","16","18","30","32","34","36","38","50","52","54","56","58","70","72","74","76","78","90","92","94","96","98"] },
+    { group: "Chú thích Cột T", short: "T35: Nhỏ Nhỏ", name: "Cột T35: Nhỏ Nhỏ (25s)", count: 25, excelMax: 26, nums: ["00","11","22","33","44","01","10","02","20","03","30","04","40","12","21","13","31","14","41","23","32","24","42","34","43"] },
+    { group: "Chú thích Cột T", short: "T37: To To", name: "Cột T37: To To (25s)", count: 25, excelMax: 26, nums: ["55","66","77","88","99","56","65","57","75","58","85","59","95","67","76","68","86","69","96","78","87","79","97","89","98"] },
+    { group: "Chú thích Cột T", short: "T39: Nhỏ To", name: "Cột T39: Nhỏ To (25s)", count: 25, excelMax: 26, nums: ["05","06","07","08","09","15","16","17","18","19","25","26","27","28","29","35","36","37","38","39","45","46","47","48","49"] },
+    { group: "Chú thích Cột T", short: "T41: To Nhỏ", name: "Cột T41: To Nhỏ (25s)", count: 25, excelMax: 26, nums: ["90","91","92","93","94","80","81","82","83","84","70","71","72","73","74","60","61","62","63","64","50","51","52","53","54"] },
+    { group: "Chú thích Cột T", short: "T43: Dàn 50s", name: "Cột T43: Dàn 50 số (Chú thích)", count: 50, excelMax: 15, nums: ["50","01","02","03","05","08","10","11","14","15","16","17","18","19","21","22","24","28","29","30","31","32","33","35","38","40","41","44","45","48","53","55","58","59","65","67","69","70","71","75","79","80","83","84","88","89","91","92","93","94"] },
+    { group: "Chú thích Cột T", short: "T44: Dàn 44s", name: "Cột T44: Dàn 44 số (Chú thích)", count: 44, excelMax: 16, nums: ["02","05","08","10","11","14","15","16","17","21","22","24","29","30","31","32","33","35","40","41","43","44","45","48","49","50","53","59","63","65","67","68","75","77","79","80","88","89","90","91","92","93","97","99"] }
+  ];
+}
+
+
+/* Lịch nuôi theo ngày trong tháng (tab 'tính' BB–BJ): khoảng ngày -> dàn đang nuôi */
+function getLichNuoiThang() {
+  const byShort = {};
+  getDanConfigs().forEach(c => { byShort[c.short] = c; });
+  return [
+    { from: 4,  to: 10, label: "Mùng 4 nổ 44 → nuôi Tổng 3-8 (4→10)",  dan: byShort["T3-8 (4→10)"] },
+    { from: 8,  to: 14, label: "Từ ngày 8–14 → nuôi Tổng 4-9",          dan: byShort["T4-9 (8→14)"] },
+    { from: 15, to: 22, label: "Từ ngày 15–22 → nuôi 2 Kép",            dan: byShort["2 Kép (15→22)"] },
+    { from: 26, to: 31, label: "Từ ngày 26–hết tháng → nuôi Tổng 1-6",  dan: byShort["T1-6 (26→hết)"] }
+  ].filter(x => x.dan);
+}
+
+/* Các dàn có CÙNG tập số với tập `nums` (so với toàn bộ dàn đã cấu hình + danh sách thêm vào) */
+function findDuplicateDans(nums, extraLists) {
+  const sig = a => Array.from(new Set(a)).sort().join(",");
+  const target = sig(nums), hits = [];
+  const pools = [].concat(
+    getDanConfigs().map(c => ({ name: c.name, nums: c.nums })),
+    getChamTongConfigs().map(c => ({ name: c.name, nums: c.nums })),
+    getBoKep4SoConfigs().map(c => ({ name: c.name, nums: c.nums })),
+    getImageF3F9A1Configs().map(c => ({ name: c.name, nums: c.nums })),
+    extraLists || []
+  );
+  pools.forEach(p => { if (sig(p.nums) === target) hits.push(p.name); });
+  return Array.from(new Set(hits));
+}
+
+
+/* Gộp MỌI dàn (31 dàn nhóm 1-2, 10 Chạm–Tổng, 5 bộ kép, dàn BR–BT/ảnh) để theo dõi gan; bỏ dàn trùng tập số. */
+function getAllDanForMonitor() {
+  const sig = n => Array.from(new Set(n)).sort().join(",");
+  const seen = new Set(), out = [];
+  const add = (group, c) => {
+    const k = sig(c.nums);
+    if (seen.has(k)) return;
+    seen.add(k);
+    out.push({ group, name: c.name, nums: c.nums, ref: c.excelMax });
+  };
+  getChamTongConfigs().forEach(c => add("Chạm–Tổng", c));
+  getDanConfigs().forEach(c => add(c.group, c));
+  getBoKep4SoConfigs().forEach(c => add("Bộ kép 4 số", c));
+  getImageF3F9A1Configs().forEach(c => add(c.subGroup, c));
+  return out;
+}
+
+function computePascalChain(gdb5) {
+  if (!gdb5 || gdb5.length < 5) return { p4: "", p3: "", p2: "", sum2: "" };
+  const d = gdb5.split("").map(Number);
+  const p4Arr = [
+    (d[0] + d[1]) % 10,
+    (d[1] + d[2]) % 10,
+    (d[2] + d[3]) % 10,
+    (d[3] + d[4]) % 10
+  ];
+  const p3Arr = [
+    (p4Arr[0] + p4Arr[1]) % 10,
+    (p4Arr[1] + p4Arr[2]) % 10,
+    (p4Arr[2] + p4Arr[3]) % 10
+  ];
+  const p2Arr = [
+    (p3Arr[0] + p3Arr[1]) % 10,
+    (p3Arr[1] + p3Arr[2]) % 10
+  ];
+  const sum2 = (p2Arr[0] + p2Arr[1]) % 10;
+  return {
+    p4: p4Arr.join(""),
+    p3: p3Arr.join(""),
+    p2: p2Arr.join(""),
+    sum2: String(sum2)
+  };
+}
+
+function computeChamSheetRow(wk, prevWk, auxMap, dailyPrizesList) {
+  // wk.nums = [T2(AF), T3(AG), T4(AH), T5(AI), T6(AJ), T7(AK), CN(AL)]
+  const n = wk.nums;
+  const monGdb = n[0] || "";
+  const satGdb = n[5] || "";
+  const rawAux = (auxMap && monGdb && auxMap[monGdb]) ? { ...auxMap[monGdb] } : { c_g74: "", d_g1: "", e_bg1: "", ar_bg1t7: "", as_g71_g74: "" };
+
+  // Tự động bổ sung từ daily_prizes nếu tuần đó có dữ liệu giải trong daily_prizes
+  if (Array.isArray(dailyPrizesList) && wk.mDt) {
+    const monStr = formatVNDate(wk.mDt);
+    const satDt = new Date(wk.mDt);
+    satDt.setDate(wk.mDt.getDate() + 5);
+    const satStr = formatVNDate(satDt);
+    const monRec = dailyPrizesList.find(d => d.date === monStr);
+    const satRec = dailyPrizesList.find(d => d.date === satStr);
+    if (monRec && Array.isArray(monRec.prizes) && monRec.prizes.length >= 2) {
+      const g1Mon = monRec.prizes[1] || "";
+      if (g1Mon.length >= 5) {
+        if (rawAux.d_g1 === "") rawAux.d_g1 = String((parseInt(g1Mon[3], 10) + parseInt(g1Mon[4], 10)) % 10);
+        if (rawAux.e_bg1 === "") rawAux.e_bg1 = g1Mon[1];
+      }
+    }
+    if (satRec && Array.isArray(satRec.prizes) && satRec.prizes.length >= 2) {
+      const g1Sat = satRec.prizes[1] || "";
+      if (g1Sat.length >= 5 && rawAux.ar_bg1t7 === "") {
+        rawAux.ar_bg1t7 = g1Sat[1];
+      }
+    }
+  }
+
+  // Không tự suy ra c_g74 / d_g1 / e_bg1 / ar_bg1t7 / as_g71_g74 từ GĐB: các cột này lấy từ Giải Nhất & Giải Bảy.
+  // Tuần chưa có dữ liệu giải Nhất/Bảy để trống cho tới khi update_xsmb.py bù được.
+  const byDay = auxCols(wk);
+  Object.keys(byDay).forEach(k => { if (k !== 'g1cn') rawAux[k] = byDay[k]; });
+  const aux = rawAux;
+
+  const dig = (s, idx) => (s && s.length > idx) ? parseInt(s[idx], 10) : null;
+  const modAdd = (x, y) => (x !== null && y !== null) ? String((x + y) % 10) : "";
+  const modSub = (x, y) => (x !== null && y !== null) ? String(((x - y) % 10 + 10) % 10) : "";
+
+  // T2 (AF = n[0])
+  const b2 = dig(n[0], 1), c2 = dig(n[0], 2), d2 = dig(n[0], 3), e2 = dig(n[0], 4);
+  // T3 (AG = n[1])
+  const b3 = dig(n[1], 1), c3 = dig(n[1], 2), d3 = dig(n[1], 3), e3 = dig(n[1], 4);
+  // T4 (AH = n[2])
+  const b4 = dig(n[2], 1), c4 = dig(n[2], 2), d4 = dig(n[2], 3), e4 = dig(n[2], 4);
+  // T5 (AI = n[3])
+  const b5 = dig(n[3], 1), c5 = dig(n[3], 2), d5 = dig(n[3], 3), e5 = dig(n[3], 4);
+  // T6 (AJ = n[4])
+  const b6 = dig(n[4], 1), c6 = dig(n[4], 2), d6 = dig(n[4], 3), e6 = dig(n[4], 4);
+  // T7 (AK = n[5])
+  const b7 = dig(n[5], 1), c7 = dig(n[5], 2), d7 = dig(n[5], 3), e7 = dig(n[5], 4);
+  // CN (AL = n[6])
+  const b8 = dig(n[6], 1), c8 = dig(n[6], 2), d8 = dig(n[6], 3), e8 = dig(n[6], 4);
+
+  // Cộng dồn 7 ngày trong tuần (AT, AU, AV)
+  const dList = [d2, d3, d4, d5, d6, d7, d8];
+  const bList = [b2, b3, b4, b5, b6, b7, b8];
+  const cList = [c2, c3, c4, c5, c6, c7, c8];
+
+  const sumDigits = (arr) => arr.every(v => v !== null) ? String(arr.reduce((a, b) => a + b, 0) % 10) : "";
+
+  // Pascal 7 ngày (BF..BZ) & Tổng 2 số Pascal (AX..BD)
+  const pascals = n.map(x => computePascalChain(x));
+
+  return {
+    weekLabel: wk.label,
+    // Nhóm 2: Tách số T2 -> CN (A..AE)
+    A: modAdd(d2, e2), B: modSub(d2, e2),
+    C: aux.c_g74, D: aux.d_g1, E: aux.e_bg1,
+    F: b2 ?? "", G: c2 ?? "",
+    H: c3 ?? "", I: modAdd(d3, e3), J: modSub(d3, e3), K: b3 ?? "",
+    L: b4 ?? "", M: c4 ?? "", N: modAdd(d4, e4), O: modSub(d4, e4),
+    P: b5 ?? "", Q: c5 ?? "", R: modAdd(e5, d5), S: modSub(e5, d5),
+    T: b6 ?? "", U: c6 ?? "", V: modAdd(e6, d6), W: modSub(e6, d6),
+    X: b7 ?? "", Y: c7 ?? "", Z: modAdd(e7, d7), AA: modSub(e7, d7),
+    AB: b8 ?? "", AC: c8 ?? "", AD: modAdd(e8, d8), AE: modSub(e8, d8),
+    // Nhóm 1: GĐB gốc T2 -> CN (AF..AL)
+    AF: n[0] || "", AG: n[1] || "", AH: n[2] || "", AI: n[3] || "", AJ: n[4] || "", AK: n[5] || "", AL: n[6] || "",
+    // Nhóm 3: Cầu chạm tuần (AM..AV)
+    AM: c4 ?? "", AN: c7 ?? "", AO: c8 ?? "",
+    AP: e5 !== null ? String((e5 + 1) % 10) : "",
+    AQ: e6 !== null ? String(((e6 - 1) % 10 + 10) % 10) : "",
+    AR: aux.ar_bg1t7, AS: aux.as_g71_g74,
+    AT: sumDigits(dList), AU: sumDigits(bList), AV: sumDigits(cList),
+    // Nhóm 5: Tổng 2 số Pascal (AX..BD)
+    AX: pascals[0].sum2, AY: pascals[1].sum2, AZ: pascals[2].sum2,
+    BA: pascals[3].sum2, BB: pascals[4].sum2, BC: pascals[5].sum2, BD: pascals[6].sum2,
+    // Nhóm 4: Chi tiết Pascal 7 ngày (BF..BZ)
+    pascals
+  };
+}
+
+
+// ==================== TÍNH TOÁN TỰ ĐỘNG CÁC CỘT SOI CẦU SHEET 2 ('tính' CỘT AA -> BA) ====================
+function getBo8So(twoDigits) {
+  if (!twoDigits || twoDigits.length < 2) return "";
+  const a = parseInt(twoDigits[0], 10);
+  const b = parseInt(twoDigits[1], 10);
+  const bong = (x) => (x + 5) % 10;
+  const ba = bong(a), bb = bong(b);
+  const set = new Set([
+    `${a}${b}`, `${b}${a}`,
+    `${a}${bb}`, `${bb}${a}`,
+    `${ba}${b}`, `${b}${ba}`,
+    `${ba}${bb}`, `${bb}${ba}`
+  ]);
+  return Array.from(set).sort().join(", ");
+}
+
+function computeTinhCauRow(wk, g1cnMap, dailyPrizesList) {
+  // wk.nums = [T2(AG), T3(AH), T4(AI), T5(AJ), T6(AK), T7(AL), CN(AM)]
+  const n = wk.nums;
+  const monGdb = n[0] || "";
+  const sunGdb = n[6] || "";
+  const byDayT = auxCols(wk);
+  let g1cnVal = byDayT.g1cn !== undefined ? byDayT.g1cn : ((g1cnMap && monGdb && g1cnMap[monGdb] !== undefined && g1cnMap[monGdb] !== "") ? g1cnMap[monGdb] : "");
+  if (g1cnVal === "" && Array.isArray(dailyPrizesList) && wk.mDt) {
+    const sunDt = new Date(wk.mDt);
+    sunDt.setDate(wk.mDt.getDate() + 6);
+    const sunRec = dailyPrizesList.find(d => d.date === formatVNDate(sunDt));
+    if (sunRec && Array.isArray(sunRec.prizes) && sunRec.prizes[1] && sunRec.prizes[1].length >= 2) {
+      g1cnVal = String((parseInt(sunRec.prizes[1][0], 10) + parseInt(sunRec.prizes[1][1], 10)) % 10);
+    }
+  }
+
+  const dig = (s, idx) => (s && s.length > idx) ? parseInt(s[idx], 10) : null;
+  const modAdd = (x, y) => (x !== null && y !== null) ? String((x + y) % 10) : "";
+
+  // T2 (AG = n[0]): d=3, e=4
+  const d2 = dig(n[0], 3), e2 = dig(n[0], 4);
+  // T3 (AH = n[1]): b=1, c=2, d=3, e=4
+  const b3 = dig(n[1], 1), c3 = dig(n[1], 2), d3 = dig(n[1], 3), e3 = dig(n[1], 4);
+  // T4 (AI = n[2]): a=0
+  const a4 = dig(n[2], 0);
+  // T5 (AJ = n[3]): a=0, b=1, c=2, d=3, e=4
+  const a5 = dig(n[3], 0), b5 = dig(n[3], 1), c5 = dig(n[3], 2), d5 = dig(n[3], 3), e5 = dig(n[3], 4);
+  const mid3T5 = (n[3] && n[3].length >= 4) ? n[3].slice(1, 4) : "";
+  const cdT5 = (n[3] && n[3].length >= 4) ? n[3].slice(2, 4) : "";
+  const deT5 = (n[3] && n[3].length >= 5) ? n[3].slice(3, 5) : "";
+  // T6 (AK = n[4]): c=2, d=3
+  const c6 = dig(n[4], 2), d6 = dig(n[4], 3);
+  // T7 (AL = n[5]): e=4
+  const e7 = dig(n[5], 4);
+  // CN (AM = n[6]): a=0
+  const a8 = dig(n[6], 0);
+
+  return {
+    weekLabel: wk.label,
+    AA: modAdd(d2, e2),       // tong (D+E)T2
+    AB: mid3T5,               // Tổng(3N) T5 (bcd)
+    AC: modAdd(c5, d5),       // tổng(C+D) T5
+    AD: modAdd(d5, e5),       // tong(d+e) T5
+    AE: modAdd(e7, a8),       // Tổng(eT7+aCN)
+    AF: modAdd(e3, a4),       // cham e(T3)+a(T4)
+    AG: n[0] || "", AH: n[1] || "", AI: n[2] || "", AJ: n[3] || "", AK: n[4] || "", AL: n[5] || "", AM: n[6] || "",
+    AN: g1cnVal,              // chạm(a+b G1CN)
+    AO: g1cnVal,              // tong(a+b G1CN)
+    AP: c3 ?? "",             // tổng C(T3)
+    AQ: modAdd(b3, c3),       // tong(b+c)T3
+    AR: modAdd(c3, d3),       // tong(c+d)T3
+    AS: cdT5,                 // tong (C&D) T5 (2 số cd)
+    AT: modAdd(c6, d6),       // tong (C&D) T6
+    AU: deT5,                 // bộ (de)T5
+    AU_bo: getBo8So(deT5),    // dàn 8 số của bộ (de)T5
+    AY: c5 ?? "",             // tong c T5
+    AZ: c5 ?? "",             // Cham C T5
+    BA: modAdd(a5, b5)        // chạm (a+b) db t5
+  };
+}
+
+
+function getChamTongConfigs() {
+  // 10 dàn Chạm–Tổng C0,T0 → C9,T9 (Max chuẩn từ tab 'tổng' BF–BH; số lấy từ Comment). Sắp theo C0..C9.
+  const list = [
+    { name: "C1,T1", excelMax: 21, nums: ["01","10","11","12","21","13","31","14","41","15","51","16","61","17","71","18","81","19","91","29","92","38","83","47","74","56","65"] },
+    { name: "C0,T0", excelMax: 23, nums: ["00","01","10","02","20","03","30","04","40","05","50","06","60","07","70","08","80","09","90","19","91","28","82","37","73","46","64","55"] },
+    { name: "C2,T2", excelMax: 29, nums: ["02","20","12","21","22","23","32","24","42","25","52","26","62","27","72","28","82","29","92","11","66","39","93","48","84","57","75"] },
+    { name: "C3,T3", excelMax: 26, nums: ["03","30","13","31","23","32","33","34","43","35","53","36","63","37","73","38","83","39","93","12","21","49","94","58","85","67","76"] },
+    { name: "C4,T4", excelMax: 32, nums: ["04","40","14","41","24","42","34","43","44","45","54","46","64","47","74","48","84","49","94","13","31","22","59","95","68","86","77"] },
+    { name: "C5,T5", excelMax: 37, nums: ["05","50","15","51","25","52","35","53","45","54","55","56","65","57","75","58","85","59","95","14","41","23","32","69","96","78","87"] },
+    { name: "C6,T6", excelMax: 27, nums: ["06","60","16","61","26","62","36","63","46","64","56","65","66","67","76","68","86","69","96","15","51","24","42","33","88","79","97"] },
+    { name: "C7,T7", excelMax: 21, nums: ["07","70","17","71","27","72","37","73","47","74","57","75","67","76","77","78","87","79","97","16","61","25","52","34","43","89","98"] },
+    { name: "C8,T8", excelMax: 34, nums: ["08","80","18","81","28","82","38","83","48","84","58","85","68","86","78","87","88","89","98","17","71","26","62","35","53","44","99"] },
+    { name: "C9,T9", excelMax: 27, nums: ["09","90","19","91","29","92","39","93","49","94","59","95","69","96","79","97","89","98","99","18","81","27","72","36","63","45","54"] }
+  ];
+  return list.sort((x, y) => x.name.localeCompare(y.name));
+}
+
+
+function getImageF3F9A1Configs() {
+  const all100 = Array.from({ length: 100 }, (_, i) => String(i).padStart(2, '0'));
+  const hasCham = (s, d) => s[0] === String(d) || s[1] === String(d);
+  const hasTong = (s, t) => ((+s[0] + +s[1]) % 10) === t;
+  const bo8 = (two) => {
+    const a = +two[0], b = +two[1], ba = (a + 5) % 10, bb = (b + 5) % 10;
+    return Array.from(new Set([`${a}${b}`,`${b}${a}`,`${a}${bb}`,`${bb}${a}`,`${ba}${b}`,`${b}${ba}`,`${ba}${bb}`,`${bb}${ba}`]));
+  };
+  const kepBang = ["00","11","22","33","44","55","66","77","88","99"];
+
+  const items = [
+    // 1. Chạm 0..9 (BC-BE)
+    ...[0,1,2,3,4,5,6,7,8,9].map((d, idx) => {
+      const excelMaxArr = [41,40,41,33,41,50,35,40,43,43];
+      return { subGroup: "Chạm 0-9 (BC-BE)", name: `Chạm ${d}`, excelMax: excelMaxArr[idx] || 40, nums: all100.filter(s => hasCham(s, d)) };
+    }),
+    // 2. Tổng 0..9 (BF-BG)
+    ...[0,1,2,3,4,5,6,7,8,9].map((t, idx) => {
+      const excelMaxArr = [54,72,85,78,63,59,69,55,68,92];
+      return { subGroup: "Tổng 0-9 (BF-BG)", name: `Tổng ${t}`, excelMax: excelMaxArr[idx] || 75, nums: all100.filter(s => hasTong(s, t)) };
+    }),
+    // 3. Bộ 2 số (BH-BI): 02, 01, 03, 04, 12, 13, 14, 23, 24, 34
+    ...[
+      { b: "02", mx: 63 }, { b: "01", mx: 65 }, { b: "03", mx: 100 }, { b: "04", mx: 88 },
+      { b: "12", mx: 83 }, { b: "13", mx: 83 }, { b: "14", mx: 76 }, { b: "23", mx: 100 },
+      { b: "24", mx: 79 }, { b: "34", mx: 82 }
+    ].map(x => ({ subGroup: "Bộ 8 số (BH-BI)", name: `Bộ ${x.b}`, excelMax: x.mx, nums: bo8(x.b) })),
+    // 4. Bộ Kép 4 số (BK-BM): 11, 00, 22, 33, 44 (mỗi bộ 4 số tăng/giảm 5 đơn vị)
+    ...[
+      { k: "11", mx: 149, nums: ["11", "16", "61", "66"] },
+      { k: "00", mx: 126, nums: ["00", "05", "50", "55"] },
+      { k: "22", mx: 142, nums: ["22", "27", "72", "77"] },
+      { k: "33", mx: 162, nums: ["33", "38", "83", "88"] },
+      { k: "44", mx: 134, nums: ["44", "49", "94", "99"] }
+    ].map(x => ({ subGroup: "Bộ Kép 4 số (BK-BM)", name: `Bộ ${x.k} (4s)`, excelMax: x.mx, nums: x.nums })),
+    // 5. Các dàn riêng lẻ & dàn khối màu trong ảnh (BR-BT & BD-BM)
+    { subGroup: "Dàn lẻ / Khối (BR-BT & BD-BM)", name: "Dàn 17 (33..98) - Ảnh", excelMax: 17, nums: ["33","34","35","36","37","38","43","53","63","73","83","44","45","46","47","48","54","55","56","57","58","64","65","66","67","68","74","75","76","77","78","84","85","86","87","88","94","95","96","97","98"] },
+    { subGroup: "Dàn lẻ / Khối (BR-BT & BD-BM)", name: "Dàn 18 (26..99) - Ảnh", excelMax: 18, nums: ["26","62","27","72","28","82","29","92","36","63","37","73","38","83","39","93","46","64","47","74","48","84","49","94","56","65","57","75","58","85","59","95","67","76","68","86","69","96","78","87","79","97","89","98","99"] },
+    { subGroup: "Dàn lẻ / Khối (BR-BT & BD-BM)", name: "Dàn Xanh Dương (50s) - Ảnh", excelMax: 25, nums: ["01","02","03","05","08","10","11","14","15","16","17","18","19","21","22","24","28","29","30","31","32","33","35","38","40","41","44","45","48","50","53","55","58","59","65","67","69","70","71","75","79","80","83","84","88","89","91","92","93","94"] },
+    { subGroup: "Dàn lẻ / Khối (BR-BT & BD-BM)", name: "Dàn Vàng (50s) - Ảnh", excelMax: 25, nums: ["00","04","06","07","09","12","13","20","23","25","26","27","34","36","37","39","42","43","46","47","49","51","52","54","56","57","60","61","62","63","64","66","68","72","73","74","76","77","78","81","82","85","86","87","90","95","96","97","98","99"] },
+    { subGroup: "Dàn lẻ / Khối (BR-BT & BD-BM)", name: "Dàn Hồng (Max 21 - 32s) - Ảnh", excelMax: 21, nums: ["06","07","08","09","16","17","18","19","23","24","25","26","33","34","35","36","56","57","58","59","66","67","68","69","73","74","75","76","83","84","85","86"] },
+    { subGroup: "Dàn lẻ / Khối (BR-BT & BD-BM)", name: "Dàn Đỏ (Max 19 - 30s) - Ảnh", excelMax: 19, nums: ["03","13","23","33","43","53","63","73","83","93","05","15","25","35","45","55","65","75","85","95","07","17","27","37","47","57","67","77","87","97"] },
+    { subGroup: "Dàn lẻ / Khối (BR-BT & BD-BM)", name: "Dàn Tím (60s) - Ảnh", excelMax: 20, nums: ["04","06","07","12","13","18","23","25","26","28","35","37","46","47","53","58","60","66","69","70","79","80","83","94","95","98"] },
+    // 6. Các bộ 5 số / dàn cột BR-BT (Đúng Max thực tế từ ảnh Excel)
+    ...[
+      { n: "Dàn BR-1 (03..83)", mx: 124, nums: ["03","23","43","63","83"] },
+      { n: "Dàn BR-2 (01..81)", mx: 195, nums: ["01","21","41","61","81"] },
+      { n: "Dàn BR-3 (05..85)", mx: 134, nums: ["05","25","45","65","85"] },
+      { n: "Dàn BR-4 (07..87)", mx: 192, nums: ["07","27","47","67","87"] },
+      { n: "Dàn BR-5 (09..89)", mx: 104, nums: ["09","29","49","69","89"] },
+      { n: "Dàn BR-6 (10..90)", mx: 115, nums: ["10","30","50","70","90"] },
+      { n: "Dàn BR-7 (12..92)", mx: 129, nums: ["12","32","52","72","92"] },
+      { n: "Dàn BR-8 (14..94)", mx: 137, nums: ["14","34","54","74","94"] },
+      { n: "Dàn BR-9 (16..96)", mx: 113, nums: ["16","36","56","76","96"] },
+      { n: "Dàn BR-10 (18..98)", mx: 186, nums: ["18","38","58","78","98"] },
+      { n: "Dàn BR-11 (11..19)", mx: 118, nums: ["11","13","15","17","19"] },
+      { n: "Dàn BR-12 (31..39)", mx: 111, nums: ["31","33","35","37","39"] },
+      { n: "Dàn BR-13 (51..59)", mx: 155, nums: ["51","53","55","57","59"] },
+      { n: "Dàn BR-14 (71..79)", mx: 101, nums: ["71","73","75","77","79"] },
+      { n: "Dàn BR-15 (91..99)", mx: 106, nums: ["91","93","95","97","99"] },
+      { n: "Dàn BR-16 (00..08)", mx: 98,  nums: ["00","02","04","06","08"] },
+      { n: "Dàn BR-17 (20..28)", mx: 125, nums: ["20","22","24","26","28"] },
+      { n: "Dàn BR-18 (40..48)", mx: 140, nums: ["40","42","44","46","48"] },
+      { n: "Dàn BR-19 (60..68)", mx: 138, nums: ["60","62","64","66","68"] },
+      { n: "Dàn BR-20 (80..88)", mx: 114, nums: ["80","82","84","86","88"] }
+    ].map(x => ({ subGroup: "Nhóm Dàn BR-BT (Ảnh)", name: x.n, excelMax: x.mx, nums: x.nums }))
+  ];
+
+  // Detect duplicate sets (dàn có cùng tập hợp số hoặc trùng hoàn toàn với dàn khác)
+  const seenSignatures = new Map();
+  items.forEach(it => {
+    const sig = Array.from(new Set(it.nums)).sort().join(",");
+    if (seenSignatures.has(sig)) {
+      it.dupOf = seenSignatures.get(sig);
+    } else {
+      seenSignatures.set(sig, it.name);
+    }
+  });
+  return items;
+}
+const FIVE_RE=/^\d{5}$/, days=['T2','T3','T4','T5','T6','T7','CN'], labels=['ĐB','G1',...[2,6,4,6,3,4].flatMap((n,i)=>Array.from({length:n},(_,j)=>'G'+(i+2)+'-'+(j+1)))];
+function shift(s,n){let d=parseVNDate(s);d.setDate(d.getDate()+n);return formatVNDate(d)}
+function ok(p){return [1,10,27].includes(p.length)&&p.every((x,i)=>/^\d+$/.test(x)&&x.length===(i<10?5:i<20?4:i<23?3:2))}
+function merge(m,d,p){
+ if(!/^\d\d\/\d\d\/\d{4}$/.test(d)||shift(d,0)!==d||!ok(p))throw Error('Sai dữ liệu '+d);
+ let old=m[d]||[];
+ if(p.some((x,i)=>old[i]&&old[i]!==x))throw Error('Khác dữ liệu đã lưu '+d);
+ if(old.length<p.length)m[d]=p
+}
+function seed(data){
+ let m={};
+ for(let w of data.weeks_gdb)w.nums.forEach((v,i)=>{if(v)merge(m,shift(w.monday,i),[v])});
+ for(let r of data.daily_prizes)merge(m,r.date,r.prizes.slice(0,10));
+ let b=data.latest_full_board;merge(m,b.date,[b.db,b.g1,...b.g2,...b.g3,...b.g4,...b.g5,...b.g6,...b.g7]);return m
+}
+function tables(m,src){
+ let dates=Object.keys(m).sort((a,b)=>parseVNDate(b)-parseVNDate(a)), wm={},daily=[],aux={},out={};
+ function tab(name,h){let t=out[name]={h,r:[],marks:{}};return t}
+ let raw=tab('KET_QUA',['Ngày',...labels,'Đủ giải']),pc=tab('Pascal',['Ngày','ĐB','Đuôi','Tổng','P4','P3','P2','Tổng P2','Bộ đuôi','a+b','c+d','e+a kế','Tích d×e','G7-3 tổng','G7-4 tổng']);
+ for(let d of dates){
+ let p=m[d],n=p[0],mo=shift(d,-((parseVNDate(d).getDay()+6)%7));
+ if(!wm[mo])wm[mo]={mDt:parseVNDate(mo),label:mo,nums:Array(7).fill('')};
+ wm[mo].nums[(parseVNDate(d).getDay()+6)%7]=n;
+ raw.r.push([d,...p,...Array(27-p.length).fill(''),p.length+'/27']);
+ if(p.length>=10)daily.unshift({date:d,prizes:p.slice(0,10)});
+ if(p.length===27)aux[d]={g1:p[1],g7:p.slice(23)};
+ let a=computePascalChain(n),nx=m[shift(d,1)];
+ pc.r.push([d,n,n.slice(-2),sumLast2(n),a.p4,a.p3,a.p2,a.sum2,getBo8So(n.slice(-2)),sumLast2(n.slice(0,2)),sumLast2(n.slice(2,4)),nx?sumLast2(n[4]+nx[0][0]):'',n[3]*n[4],sumLast2(p[25])??'',sumLast2(p[26])??''])
+ }
+ globalData={daily_aux:aux};
+ let weeks=Object.values(wm),hist=getAllHistoricalGDB(weeks);
+ let dash=tab('Tổng quan',['XSMB','Kết quả','Cách đọc']);
+ dash.r=[['Kỳ mới nhất',dates[0],'Ngày mở thưởng gần nhất trong bảng'],['Đặc biệt',m[dates[0]][0],'Giữ đủ 5 chữ số'],['Số kỳ',dates.length,'Chỉ đếm ngày có giải đặc biệt'],['Đủ 27 giải',dates.filter(d=>m[d].length===27).length,'Xem cột AC trong KET_QUA'],['Chỉ có 10 giải',dates.filter(d=>m[d].length===10).length,'Từ ĐB đến hết giải ba'],['Chỉ có ĐB',dates.filter(d=>m[d].length===1).length,'Ô trống là dữ liệu chưa có'],['Tuần',weeks.length,'Mỗi dòng bắt đầu từ thứ Hai'],['Tổng và chạm 35','Màu vàng','Chữ số vắng trong 7 ngày sau khi đủ 7 kết quả'],['Ghép','Màu xanh','Hai số cuối ĐB hôm sau ghép được từ hai vị trí khác nhau'],['Chạm và tính','a b c d e','Năm chữ số từ trái sang phải. Cộng, trừ lấy phần dư modulo 10'],['Bộ','Bóng +5','Đổi từng chữ số với bóng, đảo thứ tự và loại trùng'],['Chu kỳ','Đơn vị kỳ','Bỏ qua ngày trống. Số liệu mô tả lịch sử đã lưu'],['Nguồn','Web cũ','data.json và quy tắc app.js, bổ sung cột từ sổ làm việc.xlsx'],['Tự động','18h45','Cần cài Apps Script. Xem hướng dẫn đi kèm']];
+ let week=tab('Tuần',['Thứ hai',...days]),sum=tab('Tổng 35',['Thứ hai',...days.flatMap(d=>[...'abcde'].map(k=>d+' '+k))]),touch=tab('Chạm 35',sum.h);
+ let ch=tab('Chạm tuần',['d+e T2','d−e T2','Tổng G7-4 T2','Tổng G1 T2','b G1 T2','b T2','c T2','a+b T2','c+d T2','eT2+aT3',...days.slice(1).flatMap((d,j)=>['b '+d,'c '+d,'d+e '+d,(j<2?'d−e ':'e−d ')+d,'a+b '+d,'c+d '+d,...(j<5?['e'+d+'+a'+days[j+2]]:[])]),...days.map(d=>'ĐB '+d),'c T4','c T7','c CN','e T5 +1','e T6 −1','b G1 T7','G71+74 T7','Σd','Σb','Σc','Thứ hai',...days.map(d=>'Tổng P2 '+d)]);
+ let ti=tab('tính',['Giải','Kỳ chưa ghép','Số gần nhất',...Array(14).fill(''),'Max chưa về','Tên dàn','Số con','Kỳ chưa về',...Array(4).fill(''),'Thứ hai','bcd T5 • 3 ngày','Tổng e T7+a CN','',...days.map(d=>'ĐB '+d),'Chạm a+b G1 CN','Tổng a+b G1 CN','Tổng c T3','Tổng b+c T3','Tổng c+d T3','C&D T5','C&D T6','Tổng c+d T6',...Array(3).fill(''),'Tổng c T5','Chạm c T5','Chạm a+b T5',... [0,1,2,3,4,6].map(j=>'Tổng e '+days[j]+'+a '+days[(j+1)%7]),'Tổng d+e T2','Tổng c+d T5','Tổng d+e T5']);
+ let signals8=[]; let bo=tab('Bộ tuần',['a G1 nối e ĐB T2','','','Thứ hai',...Array(8).fill(''),'e T7 nối ab CN','c CN × G5-6','c T7 × G5-6','bcd CN','ab CN ±1','cd CN ±1','',...days.map(d=>'c × abde '+d)]);
+ let trace=tab('Chi tiết bộ',['Ngày gốc','Cột','Quy tắc','Số gốc','Các bộ','Từ ngày','Đến ngày','Đủ kỳ / 7','Kết quả','Lần khớp đầu','Các số sau khi loại trùng']);
+ dash.r.push(['bộ • M–R','Theo tuần','M ghép e T7 với ab CN. P dùng bcd CN. N và O cần giải 5-6.'],['bộ • T–Z','T2 đến CN','Ghép c với a, b, d, e cùng ngày. Vàng khi không khớp đuôi ĐB cả 7 ngày sau.'],['Chi tiết bộ','Tra từng cột','Lọc theo ngày gốc và cột để xem số gốc, danh sách số và ngày khớp.']);
+ weeks.forEach((w,i)=>{
+ let n=w.nums,l=w.label,r=computeChamSheetRow(w,null,src.cham_aux_by_mon_gdb,daily),t=computeTinhCauRow(w,src.tinh_g1cn_by_mon_gdb,daily);
+ week.r.push([l,...n]);ti.r.push([...Array(25).fill(''),l,t.AB,t.AE,'',...n,t.AN,t.AO,t.AP,t.AQ,t.AR,t.AS,n[4]?n[4].slice(2,4):'',t.AT,...Array(3).fill(''),t.AY,t.AZ,t.BA]);
+ const tr=ti.r[i];
+ function markTotal(k,day,cham=false,span=7){
+   const raw=String(tr[k]??''),pair=!cham&&raw.length===1;
+   const value=pair?raw+String((+raw+5)%10):raw;
+   if(pair)tr[k]=fmt18(raw);
+   signals8.push([cham?'Chạm':'Tổng',value,shift(l,day),'Tính '+col8(k),span]);
+   if(!value)return;
+   for(let j=1;j<=span;j++){
+     let v=m[shift(l,day+j)]?.[0];
+     if(!v|| (cham?v.slice(-2).includes(value):value.includes(String(sumLast2(v)))))return;
+   }
+   ti.marks[i+','+k]=1
+ }
+ for(let j of [0,1,2,3,4,6]){
+   let next=m[shift(l,j+1)]?.[0];
+   tr.push(n[j]&&next?sumLast2(n[j][4]+next[0]):'');
+   markTotal(tr.length-1,j+1)
+ }
+ tr.push(t.AA,t.AC,t.AD);
+ for(let args of [[26,3,false,3],[27,6],[36,6,true],[37,6],[38,1],[39,1],[40,1],[41,3],[42,4],[43,4],[47,3],[48,3,true],[49,3,true],[56,0],[57,3],[58,3]])markTotal(...args);
+ let line=Array(26).fill('');line[3]=l;bo.r.push(line);
+ function putBo(col,j,source,keys){
+  if(!source||!keys.length)return;
+  const ids=[...new Set(keys)],numbers=[...new Set(ids.flatMap(x=>getBo8So(x).split(', ')))].sort();
+  const from=shift(l,j+1),to=shift(l,j+7);
+  let hits=[],count=0;
+  for(let k=1;k<=7;k++){
+    let date=shift(l,j+k),de=m[date]?.[0]?.slice(-2);
+    if(!de)continue;
+    count++;if(numbers.includes(de))hits.push(date+' • '+de)
+  }
+  const miss=count===7&&!hits.length;
+  line[col]=ids.join(' · ');
+  if(miss)bo.marks[i+','+col]=1;
+  const idx=trace.r.length;
+  trace.r.push([shift(l,j),String.fromCharCode(65+col),bo.h[col],source,line[col],from,to,count,hits.length?'Có về':miss?'Chưa về':'Thiếu kỳ',hits[0]||'',numbers.join(', ')]);
+  if(miss)trace.marks[idx+',8']=1
+ }
+ let g1=m[l]?.[1];
+ if(g1&&n[0])putBo(0,0,g1+' / '+n[0],[g1[0]+n[0][4]]);
+ if(n[5]&&n[6]){
+   let x=n[5][4]+n[6].slice(0,2);
+   putBo(12,6,x,[x[0]+x[1],x[2]+x[1]])
+ }
+ for(let j of [6,5]){
+   let g56=m[shift(l,j)]?.[19];
+   if(g56&&n[j])putBo(j===6?13:14,j,n[j][2]+' / '+g56,[...g56].map(x=>n[j][2]+x))
+ }
+ if(n[6]){
+   let v=n[6],x=v.slice(1,4);
+   putBo(15,6,x,[x[1]+x[0],x[1]+x[2]]);
+   for(let k of [0,2]){
+     let pair=v.slice(k,k+2);
+     putBo(16+k/2,6,pair,[-1,0,1].map(delta=>String((Number(pair)+delta+100)%100).padStart(2,'0')))
+   }
+ }
+ n.forEach((v,j)=>{if(v)putBo(19+j,j,v,[0,1,3,4].map(k=>v[2]+v[k]))});
+ let cr=[],row=[l],refs=[],stats=[];
+ n.forEach((v,j)=>{
+ let next=m[shift(l,j+1)],s=getNext7ConsecutiveDaysStats(weeks,i,j);
+ let vals=v?[v[1],v[2],sumLast2(v),((j<3?1:-1)*(v[3]-v[4])+10)%10,sumLast2(v.slice(0,2)),sumLast2(v.slice(2,4)),next?sumLast2(v[4]+next[0][0]):'']:Array(7).fill('');
+ stats.push(s);
+ let cells=j===0?[vals[2],vals[3],r.C,r.D,r.E,vals[0],vals[1],...vals.slice(4)]:vals.slice(0,j===6?6:7);
+ cr.push(...cells);refs.push(...cells.map((_,k)=>j+(j<6&&k===cells.length-1?1:0)));
+ for(let k=0;k<5;k++){if(v&&s.count===7){if(!s.sumsSet.has(+v[k]))sum.marks[i+','+row.length]=1;if(!s.chamSet.has(+v[k]))touch.marks[i+','+row.length]=1} row.push(v[k]||'')}
+ });
+ let pas=n.map(v=>v?computePascalChain(v):{p4:'',p3:'',p2:'',sum2:''});
+ cr.push(...n,r.AM,r.AN,r.AO,r.AP,r.AQ,r.AR,r.AS,r.AT,r.AU,r.AV,l,...pas.map(x=>x.sum2));
+ refs.push(...Array(7).fill(-1),2,5,6,3,4,5,5,6,6,6,-1,0,1,2,3,4,5,6);
+ refs.forEach((j,k)=>{if(j>=0&&/^\d$/.test(String(cr[k]))&&stats[j].count===7&&(k>=58&&k<=60?!stats[j].sumsSet.has(+cr[k])&&!stats[j].sumsSet.has((+cr[k]+5)%10):!stats[j].chamSet.has(+cr[k])))ch.marks[i+','+k]=1});
+ refs.forEach((j,k)=>{if(j>=0)signals8.push(k>=58&&k<=60?['Tổng',cr[k]===''?'':String(cr[k])+String((+cr[k]+5)%10),shift(l,j),'Tổng '+col8(k),7]:['Chạm',cr[k],shift(l,j),'Chạm '+col8(k),7])});
+ ch.r.push(cr); sum.r.push(row);touch.r.push(row)
+ });
+ let g=tab('Ghép',['Ngày','ĐB sau','Đuôi',...labels.slice(0,10),...labels.slice(0,10).map(x=>'Kỳ '+x)]);
+ buildGhepRows(daily).rows.reverse().forEach((v,i)=>{g.r.push([v.date,v.nextDb,v.nextDe,...v.cells.map(c=>c.p),...v.cells.map(c=>v.pending?'':c.streak)]);v.cells.forEach((c,j)=>{if(c.hit)g.marks[i+','+(3+j)]=2})});
+ let cy=tab('Chu kỳ',['Nhóm','Tên dàn','Số lượng','Kỳ chưa ra','Mốc Excel / web','Max đã khép','Gần nhất','Đuôi','Danh sách','Max áp dụng','Số lần về']);
+ for(let c of getAllDanForMonitor()){let e=evaluateDan(hist,c.nums,c.ref);cy.r.push([c.group,c.name,c.nums.length,e.gan,e.ref,e.maxObserved,e.lastHitDate,e.lastHitDe,c.nums.join(', '),Math.max(e.effMax,e.gan),e.hits])}
+ cy.r.sort((a,b)=>Number(!a[1].startsWith('Cột T'))-Number(!b[1].startsWith('Cột T')));
+ let gh=buildGhepRows(daily);
+ for(let i=0;i<10;i++)ti.r[i].splice(0,3,labels[i],gh.streaks[i],daily[daily.length-1].prizes[i]);
+ cy.r.forEach((c,i)=>ti.r[i].splice(17,4,c[9],c[1],c[2],c[3]));
+ dash.r.push(['tính • D–Q','Nhập tay','Được giữ nguyên khi cập nhật. Không sắp xếp cả trang.'],['tính • AA / AP','Màu vàng','Không có tổng nào khớp trong 3 ngày (AA) hoặc 7 ngày (AP) sau thứ Năm.']);
+ dash.r.push(['tính • AB và AY–BD','Tổng nối ngày','Lấy e ngày trước cộng a ngày sau. Xét 7 ngày sau ngày thứ hai của cặp.'],['tính • R và U','102 dàn','R lấy số lớn nhất giữa mốc gốc, Max đã khép và chuỗi hiện tại U.']);
+ const hd=Array(74).fill('');
+ days.forEach((d,j)=>{for(let k=0;k<5;k++)hd[6*j+k]=d+' '+'abcde'[k];hd[42+j]='ĐB '+d});
+ hd.splice(41,1,'Thứ hai');
+ hd.splice(49,25,'Max','Dàn 5 số','Chưa về','','Max tổng','Tổng','Chưa về','Bóng','Max C,T','Dàn C,T','Chưa về','','Dàn khác','Số con','Max','Chưa về','Max cặp','Tổng + bóng','Chưa về','Max chạm','Chạm','Chưa về','Max bộ','Bộ','Chưa về');
+ let tong=tab('Tổng tuần',hd);
+ weeks.forEach((w,i)=>{
+ let row=Array(74).fill('');row[41]=w.label;
+ w.nums.forEach((v,j)=>{row[42+j]=v;for(let k=0;k<5;k++){row[j*6+k]=v[k]||'';if(sum.marks[i+','+(1+5*j+k)])tong.marks[i+','+(6*j+k)]=1}});
+ tong.r.push(row)
+ });
+ delete out['Tổng 35'];
+ let pool=Array.from({length:100},(_,i)=>String(i).padStart(2,'0'));
+ let detail=tab('Chi tiết tổng',['Nhóm','Tên','Mốc gốc','Max đã khép','Chưa về','Max áp dụng','Lần gần nhất','Số lần về','Dàn số']);
+ function fill6(i,j,group,name,nums,ref){
+ let e=evaluateDan(hist,nums,ref),mx=Math.max(e.effMax,e.gan);
+ detail.r.push([group,name,ref,e.maxObserved,e.gan,mx,e.lastHitDate,e.hits,nums.join(', ')]);
+ tong.r[i].splice(j,3,mx,name,e.gan);
+ return [mx,e.gan]
+ }
+ let configs=getChamTongConfigs();
+ for(let i=0;i<10;i++){
+ let b=(i+5)%10,c=configs[i];
+ fill6(i,53,'Tổng',String(i),pool.filter(n=>sumLast2(n)===i),cfg6.sum[i]);tong.r[i][56]=String(b);
+ fill6(i,57,'Chạm và tổng',c.name,c.nums,c.excelMax);
+ fill6(i,68,'Chạm',String(i),pool.filter(n=>n.includes(String(i))),cfg6.touch[i]);
+ if(i<5)fill6(i,65,'Tổng và bóng',i+' + '+b,pool.filter(n=>[i,b].includes(sumLast2(n))),cfg6.pair[i])
+ }
+ Object.keys(cfg6.bo).sort().forEach((b,i)=>fill6(i,71,'Bộ',b,getBo8So(b).split(', '),cfg6.bo[b]));
+ let short=0,long=0;
+ for(let [key,[ref,addr]] of Object.entries(cfg6.groups)){
+ let nums=key.split(','),name=addr.join(' / ');
+ let same=cy.r.find(x=>x[8].split(', ').sort().join(',')===key);
+ ref=Math.max(ref,same?.[4]||0);
+ if(nums.length===5){let i=short++;fill6(i,49,'Dàn 5 số',name,nums,ref);tong.r[i][50]=key}
+ else {let i=long++,[mx,gap]=fill6(i,61,'Dàn khác',name,nums,ref);tong.r[i].splice(61,4,name,nums.length,mx,gap)}
+ }
+ dash.r.push(['tổng • A–AO','35 chữ số','Vàng nếu chữ số vắng trong các tổng 7 ngày sau. AP ghi thứ Hai.'],['tổng • BB–BE','Tổng 0–9','BE ghi số bóng. BN–BP thống kê chung từng cặp.'],['Chi tiết tổng','Đối chiếu','Tên như AY15 / BO2 là các ô gốc có cùng dàn số.']);
+ const summary=tab('Tổng kết nuôi',['Nhóm','Tên / bộ số','Gan','Max','Gan / Max','Lý do','Số nguồn','Gần nhất','Đuôi','Nguồn đối chiếu','Kỳ dữ liệu']);
+ const overview=['Tên','Gan','Max','Gan / Max','Gần nhất','Đuôi','Số nguồn','Trạng thái','Nguồn đối chiếu','Các số'];
+ let views={};for(let k of ['Chạm','Tổng','Bộ','Dàn'])views[k]=tab(k,overview);
+ let groups=new Map(),recent=new Set(dates.slice(0,7));
+ function sig8(nums){return [...new Set(nums)].sort().join(',')}
+ function add8(type,label,nums,ref,source,base=true){
+  let id=sig8(nums);if(!id)return;
+  if(!groups.has(id))groups.set(id,{type,label,nums:id.split(','),ref:0,src:new Set(),base:false});
+  let z=groups.get(id);z.base=z.base||base;z.ref=Math.max(z.ref,Number(ref)||0);
+  if(source)z.src.add(source);return z
+ }
+ for(let r of detail.r){
+ let type=({'Chạm':'Chạm','Tổng':'Tổng','Tổng và bóng':'Tổng','Bộ':'Bộ'})[r[0]]||'Dàn';
+ let label=type==='Dàn'?r[1]:r[0]+' '+r[1];
+ add8(type,label,r[8].split(', '),r[2],'')
+ }
+ let lists=[...getDanConfigs(),...getChamTongConfigs(),...getBoKep4SoConfigs(),...getImageF3F9A1Configs()];
+ for(let c of lists){
+ let z=add8('Dàn',c.name,c.nums,c.excelMax,'');
+ if(z.type==='Dàn'&&z.label.includes('/'))z.label=c.name
+ }
+ for(let [key,[ref,addr]] of Object.entries(cfg6.groups))for(let addr1 of addr)add8('Dàn',addr1,key.split(','),ref,'Excel '+addr1);
+ for(let c of lists)if(groups.get(sig8(c.nums)).type==='Dàn')add8('Dàn',c.name,c.nums,c.excelMax,'Web '+c.name);
+ function col8(k){let s='';for(k++;k;k=Math.floor((k-1)/26))s=String.fromCharCode(65+(k-1)%26)+s;return s}
+ function live8(type,v,date,source,span=7){
+ if(v==null||v===''||!recent.has(date)||parseVNDate(shift(date,span))<=parseVNDate(dates[0]))return;
+ let nums=type==='Bộ'?getBo8So(v).split(', '):pool.filter(x=>type==='Chạm'?x.includes(String(v)):String(v).includes(String(sumLast2(x))));
+ for(let k=1;k<=span;k++){let d=shift(date,k);if(parseVNDate(d)>parseVNDate(dates[0]))break;if(!m[d]||nums.includes(m[d][0].slice(-2)))return}
+ add8(type,type+' '+v,nums,0,source+' • '+date.slice(0,5),false)
+ }
+ for(let [type,v,date,src,span] of signals8)live8(type,v,date,src,span);
+ for(let r of trace.r)if(recent.has(r[0])&&r[8]!=='Có về')for(let key of r[4].split(' · '))live8('Bộ',key,r[0],'Bộ '+r[1]);
+ const matrix=tab('Dàn 50 kỳ',['Tên dàn','Gan','Max',...dates.slice(0,50)]);
+ for(let z of groups.values()){
+ let e=evaluateDan(hist,z.nums,z.ref),mx=Math.max(e.effMax,e.gan),pct=mx?Math.round(100*e.gan/mx)+'%':'—',cnt=z.src.size;
+ let dup=cnt>=2,gan=e.gan>=15,reason=dup&&gan?'Trùng và gan':dup?'Trùng':gan?'Gan ≥ 15':e.gan===0?'Vừa về':'Theo dõi';
+ let sources=[...z.src].join('  |  ')||'Chi tiết tổng';
+ if(!z.base&&!dup)continue;
+ let row=[z.label,e.gan,mx,pct,e.lastHitDate,e.lastHitDe,cnt,reason,sources,z.nums.join(', ')];
+ views[z.type].r.push(row);
+ if(dup||gan)summary.r.push([z.type,z.label,e.gan,mx,pct,reason,cnt,e.lastHitDate,e.lastHitDe,sources,dates[0]]);
+ if(z.type==='Dàn'&&z.base){
+ let streak=0,values=[],set=new Set(z.nums);
+ for(let h of hist){streak=set.has(h.de)?0:streak+1;values.push(streak)}
+ matrix.r.push([z.label,e.gan,mx,...values.slice(-50).reverse()])
+ }
+ }
+ matrix.r.sort((a,b)=>b[1]-a[1]);
+ matrix.r.forEach((r,i)=>r.forEach((v,j)=>{if(j>=3&&v===0)matrix.marks[i+','+j]=2}));
+ const rank8=x=>x==='Trùng và gan'?0:x==='Trùng'?1:x==='Gan ≥ 15'?2:3;
+ summary.r.sort((a,b)=>rank8(a[5])-rank8(b[5])||b[2]-a[2]||b[6]-a[6]);
+ summary.r.forEach((r,i)=>{summary.marks[i+',5']=rank8(r[5])===0?3:rank8(r[5])===1?4:1});
+ for(let t of Object.values(views)){
+ t.r.sort((a,b)=>b[1]-a[1]||b[6]-a[6]);
+ t.r.forEach((r,i)=>{t.marks[i+',7']=[3,4,1,r[1]===0?2:0][rank8(r[7])]})
+ }
+ const schedule=tab('Lịch tháng',['Từ ngày','Đến ngày','Ghi chú trên web','Tên dàn','Các số']);
+ for(let c of getLichNuoiThang())schedule.r.push([c.from,c.to,c.label,c.dan.name,c.dan.nums.join(', ')]);
+ dash.r.push(['Tổng kết nuôi','Gan ≥ 15','Số kỳ có dữ liệu từ lần về gần nhất. Max gồm cả chuỗi hiện tại.'],['Trùng','Từ 2 nguồn','Cùng tập số từ các cột còn hạn hoặc danh sách dàn trùng. Xem Đối chiếu cột J.'],['Dàn 50 kỳ','Mới nhất bên trái','Xanh là kỳ về. Các số khác là chuỗi chưa về tính đến kỳ đó.'],['Giới hạn','Thống kê lịch sử','Nhiều cột có thể dùng chung dữ liệu. Gan dài không dự báo kỳ tới.']);
+  for(let [k,t] of Object.entries(out)){t.r=t.r.map(a=>a.map(x=>x??''));if(t.r.some(a=>a.length!==t.h.length))throw Error(k);t.width=t.h.map((x,j)=>Math.min( seventy(),Math.max(8,x.length+3,...t.r.map(a=>String(a[j]).length+3))))}
+ return layout9(Object.fromEntries(['Tổng kết nuôi','Chạm','Tổng','Bộ','Dàn','tính','Dàn 50 kỳ','Chạm tuần','Tổng tuần','Bộ tuần','Chạm 35','Ghép','Tuần','Pascal','Chu kỳ','Chi tiết tổng','Chi tiết bộ','Lịch tháng','KET_QUA','Tổng quan'].map(k=>[k,out[k]])))
+}
+function seventy(){return 70}
+function layout9(old){
+ let result={},summary=old['Tổng kết nuôi'],blocks=['Chạm','Tổng','Bộ','Dàn'].map(k=>summary.r.filter(r=>r[0]===k)),date=old.KET_QUA.r[0][0];
+ for(let [j,key] of ['Chạm','Tổng','Bộ'].entries()){
+ let view=old[key];view.r.sort((a,b)=>a[0].localeCompare(b[0],'vi',{numeric:true}));view.marks={};
+ view.r.forEach((r,i)=>{view.marks[i+',7']=({'Trùng và gan':3,'Trùng':4,'Gan ≥ 15':1,'Vừa về':2})[r[7]]||0});
+ blocks[j]=view.r.filter(r=>j!==1||/^Tổng [0-9]$/.test(r[0])).map(r=>[key,r[0],r[1],r[2],r[3],r[7],r[6]]);
+ }
+ blocks[3].sort((x,y)=>y[2]-x[2]||y[6]-x[6]);
+ const getNums=(k,label)=>old[k].r.find(v=>v[0]===label)?.[9]||'';
+  let offset=16-(Math.max(...blocks.slice(0,3).map(b=>b.length))+1);
+ let main={h:[],r:[],marks:{},width:[]};
+ for(let [j,k] of ['Chạm','Tổng','Bộ','Tên dàn'].entries()){
+ main.h.push('Max',k,...(j===3?['Số con']:[]),'Gan','Nguồn');if(j<3)main.h.push('');
+ }
+ for(let i=0;i<Math.max(27-offset,...blocks.map(b=>b.length));i++){
+ let line=Array(20).fill('');
+ blocks.forEach((b,j)=>{
+ let x=b[i];if(!x)return;
+ let start=j*5;
+ let label=j===3?x[1]:x[1].replace(/^(Chạm|Tổng|Bộ) /,'');
+ let values=[x[3],label,...(j===3?[old['Dàn'].r.find(v=>v[0]===x[1])?.[9].split(', ').length||'']:[]),x[2],x[6]];
+ line.splice(start,values.length,...values);
+ if(x[2]>=15)main.marks[i+','+(start+values.length-2)]=1;
+ if(x[6]>=2)main.marks[i+','+(start+values.length-1)]=4;
+ });
+ const u=i+offset;
+ if(u===16)line.splice(0,14,'Giải','Gan','Số gốc','', '', 'Kỳ','Ngày','ĐB','Đuôi','','Nhóm','Trùng','Gan','Cả hai');
+ if(u>=17&&u<27){
+ let v=old['tính'].r[u-17],q=old.KET_QUA.r[u-17];line.splice(0,3,...v.slice(0,3));line.splice(5,4,u-16,q[0],q[1],q[1].slice(-2));
+ }
+ if(u>=17&&u<21){let j=u-17,b=blocks[j];line.splice(10,4,['Chạm','Tổng','Bộ','Dàn'][j],b.filter(v=>v[6]>=2).length,b.filter(v=>v[2]>=15).length,b.filter(v=>v[6]>=2&&v[2]>=15).length)}
+ if(u===22)line.splice(10,4,'Gan','≥ 15 kỳ','Nguồn','≥ 2');
+ if(u===24)line.splice(10,4,'Kỳ cuối',date,'ĐB',old.KET_QUA.r[0][1]);
+ main.r.push(line)
+ }
+ main.h.push('Các số trong dàn');
+ main.h[14]='Các số trong bộ';
+ main.r.forEach((r,i)=>{if(blocks[2][i])r[14]=getNums('Bộ',blocks[2][i][1]);r.push(blocks[3][i]?getNums('Dàn',blocks[3][i][1]):'')});
+ result['Tổng kết nuôi']=main;
+ for(let [k,j] of [['Dàn 50 kỳ',0],['tính',18],['Đối chiếu',1]]){
+ let t=k==='Đối chiếu'?summary:old[k];t.h.push('Các số trong nhóm');t.width.push(65);
+ t.r.forEach(r=>r.push(k==='tính'?(old['Chu kỳ'].r.find(c=>c[1]===r[j])?.[8]||''):r[j]?getNums(k==='Đối chiếu'?r[0]:'Dàn',r[j]):''))
+ }
+ let tt=old['Tổng tuần'];
+ for(let [idx,title] of [[58,'Số C,T'],[61,'Dàn khác'],[72,'Số trong bộ']]){
+ tt.h.push(title);tt.width.push(62);tt.r.forEach(r=>r.push(r[idx]?old['Chi tiết tổng'].r.find(x=>x[1]===r[idx]&&x[0]===({'58':'Chạm và tổng','61':'Dàn khác','72':'Bộ'})[idx])?.[8]||'':''))
+ }
+ 
+ for(let [k,n] of [['Chạm tuần','chạm'],['tính','tính'],['Tổng tuần','tổng'],['Bộ tuần','bộ'],['Dàn','Dàn'],['Tổng kết nuôi','Đối chiếu'],['Chạm','TK Chạm'],['Tổng','TK Tổng'],['Bộ','TK Bộ']])result[n]=old[k];
+ for(let k of Object.keys(old))if(!['Chạm tuần','Tổng tuần','Bộ tuần','Tổng kết nuôi','Chạm','Tổng','Bộ'].includes(k))result[k]=old[k];
+ for(let [k,t] of Object.entries(result)){
+ if(!['Tổng kết nuôi','chạm','tính','tổng','bộ','Dàn','TK Chạm','TK Bộ','TK Tổng','Chạm 35','Dàn 50 kỳ','Ghép','Tuần'].includes(k))continue;
+ t.colors=[t.h,...t.r].map((r,i)=>r.map((v,j)=>color9(k,k==='Tổng kết nuôi'&&j<15&&i>16-offset?i+offset:i,j,t.marks[(i-1)+','+j],v)));
+ }
+ return result
+}
+function color9(k,i,j,mark,v){
+ let day=['5B9BD5','FBE4D5','A8D08D','F4B083','8EAADB','E3B64A','EA9350'],a='92D050',b='F4B083',p='BDD7EE',q='FFC000',w='FFFFFF';
+ if(mark)return ['','FFFF00','73DF89','FFAA78','80D8FF'][mark];
+ if(k==='Tổng kết nuôi'){
+ if(j===20)return !i?q:i%2?'E2F0D9':'FFF2CC';if(j===14)return !i?b:v?'FCE4D6':w;if([4,9].includes(j))return w;
+ if(!i)return ['5B9BD5',a,b,q][Math.floor(j/5)];
+ if(i===17&&j<15)return q;
+ if(i>=18&&j<15){
+ if(i===23&&j>=10)return j<12?'FFFF00':'80D8FF';
+ if(i===25&&j>=10)return j===13?'FFFF00':p;
+ if(v==='')return w;
+ return j<5?[q,'D3B3E8','88C6F4',b,a,'FF9797','DFB4F0',p,q,'BFBFBF'][i-18]:j<10?(i%2?p:'E2F0D9'):(i%2?a:b)
+ }
+ if(v==='')return w;
+ return [['9DC3E6','BDD7EE'],['92D050','C6E0B4'],['F4B083','FCE4D6'],['92D050','FFC000']][Math.floor(j/5)][(i-1)%2]
+ }
+ if(k==='chạm')return j<51?day[j<10?0:1+Math.floor((j-10)/7)]:j<58?w:j<68?day[[0,0,0,3,4,5,5,5,6,6][j-58]]:j===68?w:day[j-69];
+ if(k==='tổng')return j<41?(j%6===5?w:Math.floor(j/6)%2?b:a):j<49?w:[a,q,p,b][Math.floor((j-49)/4)%4];
+ if(k==='Chạm 35')return !j?w:Math.floor((j-1)/5)%2?b:a;
+ if(k==='bộ')return j<12?w:j<15?'9CC2E5':j<19?a:day[j-19];
+ if(k==='tính'){
+ if(j<3)return !i?q:j===2?w:['FFFF00','CEADEB','5B9BD5',b,'00CF75','FF8787','FFC000',p,a,'BFBFBF'][i-1]||w;
+ if(j<21)return !i?'5B9BD5':i%2?a:q;
+ return j>=29&&j<36?w:j<43?'EAC66A':j<50?'6BCBEE':day[(j-50)%7]
+ }
+ if(k==='Tuần')return j?day[j-1]:w;
+ if(k==='Ghép'||k==='Dàn 50 kỳ')return !i?q:j<3?p:i%2?w:'E2F0D9';
+ return !i?q:j<4?(i%2?a:b):i%2?'E2F0D9':'FCE4D6'
+}
+const sourceXS={"cham_aux_by_mon_gdb":{"10059":{"c_g74":"8","d_g1":"0","e_bg1":"7","ar_bg1t7":"1","as_g71_g74":"9"},"10593":{"c_g74":"1","d_g1":"6","e_bg1":"5","ar_bg1t7":"4","as_g71_g74":"0"},"11251":{"c_g74":"3","d_g1":"5","e_bg1":"1","ar_bg1t7":"5","as_g71_g74":"9"},"11965":{"c_g74":"9","d_g1":"4","e_bg1":"8","ar_bg1t7":"5","as_g71_g74":"9"},"12050":{"c_g74":"7","d_g1":"0","e_bg1":"6","ar_bg1t7":"5","as_g71_g74":"8"},"12456":{"c_g74":"2","d_g1":"5","e_bg1":"1","ar_bg1t7":"4","as_g71_g74":"6"},"13221":{"c_g74":"0","d_g1":"6","e_bg1":"2","ar_bg1t7":"","as_g71_g74":""},"13312":{"c_g74":"1","d_g1":"1","e_bg1":"7","ar_bg1t7":"8","as_g71_g74":"4"},"15296":{"c_g74":"4","d_g1":"4","e_bg1":"8","ar_bg1t7":"6","as_g71_g74":"9"},"15525":{"c_g74":"0","d_g1":"5","e_bg1":"9","ar_bg1t7":"1","as_g71_g74":"6"},"15877":{"c_g74":"0","d_g1":"0","e_bg1":"6","ar_bg1t7":"","as_g71_g74":""},"16179":{"c_g74":"7","d_g1":"7","e_bg1":"2","ar_bg1t7":"4","as_g71_g74":"6"},"16342":{"c_g74":"4","d_g1":"9","e_bg1":"5","ar_bg1t7":"1","as_g71_g74":"6"},"16893":{"c_g74":"9","d_g1":"1","e_bg1":"1","ar_bg1t7":"","as_g71_g74":"8"},"17108":{"c_g74":"1","d_g1":"0","e_bg1":"6","ar_bg1t7":"3","as_g71_g74":"6"},"17375":{"c_g74":"6","d_g1":"6","e_bg1":"4","ar_bg1t7":"5","as_g71_g74":"3"},"17798":{"c_g74":"9","d_g1":"0","e_bg1":"7","ar_bg1t7":"3","as_g71_g74":"5"},"18840":{"c_g74":"2","d_g1":"0","e_bg1":"9","ar_bg1t7":"0","as_g71_g74":"4"},"19052":{"c_g74":"1","d_g1":"2","e_bg1":"4","ar_bg1t7":"","as_g71_g74":""},"19412":{"c_g74":"8","d_g1":"3","e_bg1":"5","ar_bg1t7":"7","as_g71_g74":"2"},"19654":{"c_g74":"6","d_g1":"0","e_bg1":"2","ar_bg1t7":"","as_g71_g74":""},"22406":{"c_g74":"0","d_g1":"5","e_bg1":"8","ar_bg1t7":"6","as_g71_g74":"8"},"22493":{"c_g74":"1","d_g1":"6","e_bg1":"7","ar_bg1t7":"1","as_g71_g74":"9"},"22738":{"c_g74":"2","d_g1":"9","e_bg1":"7","ar_bg1t7":"4","as_g71_g74":"0"},"23488":{"c_g74":"5","d_g1":"9","e_bg1":"6","ar_bg1t7":"","as_g71_g74":""},"24192":{"c_g74":"6","d_g1":"4","e_bg1":"4","ar_bg1t7":"6","as_g71_g74":"3"},"27221":{"c_g74":"8","d_g1":"2","e_bg1":"9","ar_bg1t7":"4","as_g71_g74":"9"},"27234":{"c_g74":"1","d_g1":"2","e_bg1":"1","ar_bg1t7":"4","as_g71_g74":"2"},"27335":{"c_g74":"2","d_g1":"9","e_bg1":"7","ar_bg1t7":"","as_g71_g74":""},"28021":{"c_g74":"7","d_g1":"4","e_bg1":"6","ar_bg1t7":"3","as_g71_g74":"1"},"28448":{"c_g74":"7","d_g1":"9","e_bg1":"4","ar_bg1t7":"6","as_g71_g74":"1"},"28997":{"c_g74":"2","d_g1":"1","e_bg1":"1","ar_bg1t7":"2","as_g71_g74":"3"},"29274":{"c_g74":"9","d_g1":"4","e_bg1":"6","ar_bg1t7":"1","as_g71_g74":"2"},"30147":{"c_g74":"5","d_g1":"0","e_bg1":"7","ar_bg1t7":"1","as_g71_g74":"4"},"31409":{"c_g74":"3","d_g1":"3","e_bg1":"1","ar_bg1t7":"5","as_g71_g74":"1"},"31894":{"c_g74":"6","d_g1":"6","e_bg1":"8","ar_bg1t7":"8","as_g71_g74":"0"},"32372":{"c_g74":"7","d_g1":"1","e_bg1":"9","ar_bg1t7":"2","as_g71_g74":"6"},"32754":{"c_g74":"1","d_g1":"7","e_bg1":"8","ar_bg1t7":"1","as_g71_g74":"0"},"32775":{"c_g74":"4","d_g1":"6","e_bg1":"1","ar_bg1t7":"6","as_g71_g74":"5"},"33629":{"c_g74":"9","d_g1":"3","e_bg1":"2","ar_bg1t7":"6","as_g71_g74":"3"},"34071":{"c_g74":"2","d_g1":"5","e_bg1":"5","ar_bg1t7":"4","as_g71_g74":"5"},"34684":{"c_g74":"1","d_g1":"3","e_bg1":"7","ar_bg1t7":"9","as_g71_g74":"1"},"34990":{"c_g74":"0","d_g1":"3","e_bg1":"7","ar_bg1t7":"","as_g71_g74":""},"35024":{"c_g74":"6","d_g1":"5","e_bg1":"6","ar_bg1t7":"6","as_g71_g74":"0"},"35492":{"c_g74":"0","d_g1":"4","e_bg1":"7","ar_bg1t7":"8","as_g71_g74":"2"},"35644":{"c_g74":"8","d_g1":"4","e_bg1":"0","ar_bg1t7":"","as_g71_g74":""},"35675":{"c_g74":"6","d_g1":"2","e_bg1":"4","ar_bg1t7":"7","as_g71_g74":"7"},"36910":{"c_g74":"8","d_g1":"9","e_bg1":"9","ar_bg1t7":"2","as_g71_g74":"8"},"36917":{"c_g74":"8","d_g1":"0","e_bg1":"7","ar_bg1t7":"","as_g71_g74":""},"37573":{"c_g74":"5","d_g1":"0","e_bg1":"4","ar_bg1t7":"6","as_g71_g74":"6"},"37642":{"c_g74":"7","d_g1":"1","e_bg1":"7","ar_bg1t7":"","as_g71_g74":""},"38038":{"c_g74":"2","d_g1":"2","e_bg1":"2","ar_bg1t7":"7","as_g71_g74":"5"},"38287":{"c_g74":"2","d_g1":"8","e_bg1":"2","ar_bg1t7":"","as_g71_g74":""},"39128":{"c_g74":"9","d_g1":"5","e_bg1":"6","ar_bg1t7":"3","as_g71_g74":"5"},"39919":{"c_g74":"5","d_g1":"8","e_bg1":"4","ar_bg1t7":"1","as_g71_g74":"2"},"40273":{"c_g74":"4","d_g1":"3","e_bg1":"4","ar_bg1t7":"4","as_g71_g74":"6"},"40432":{"c_g74":"2","d_g1":"8","e_bg1":"4","ar_bg1t7":"5","as_g71_g74":"5"},"40750":{"c_g74":"5","d_g1":"8","e_bg1":"1","ar_bg1t7":"8","as_g71_g74":"1"},"40957":{"c_g74":"5","d_g1":"2","e_bg1":"5","ar_bg1t7":"9","as_g71_g74":"4"},"41066":{"c_g74":"0","d_g1":"5","e_bg1":"4","ar_bg1t7":"7","as_g71_g74":"4"},"41916":{"c_g74":"6","d_g1":"9","e_bg1":"8","ar_bg1t7":"6","as_g71_g74":"9"},"42105":{"c_g74":"9","d_g1":"9","e_bg1":"6","ar_bg1t7":"","as_g71_g74":""},"42932":{"c_g74":"6","d_g1":"9","e_bg1":"6","ar_bg1t7":"4","as_g71_g74":"4"},"43030":{"c_g74":"9","d_g1":"8","e_bg1":"4","ar_bg1t7":"9","as_g71_g74":"5"},"43104":{"c_g74":"8","d_g1":"7","e_bg1":"8","ar_bg1t7":"9","as_g71_g74":"3"},"43249":{"c_g74":"7","d_g1":"4","e_bg1":"3","ar_bg1t7":"4","as_g71_g74":"6"},"43497":{"c_g74":"2","d_g1":"3","e_bg1":"5","ar_bg1t7":"6","as_g71_g74":"3"},"44465":{"c_g74":"1","d_g1":"9","e_bg1":"4","ar_bg1t7":"1","as_g71_g74":"8"},"44481":{"c_g74":"8","d_g1":"7","e_bg1":"8","ar_bg1t7":"","as_g71_g74":""},"45071":{"c_g74":"3","d_g1":"1","e_bg1":"5","ar_bg1t7":"2","as_g71_g74":"7"},"45844":{"c_g74":"8","d_g1":"1","e_bg1":"1","ar_bg1t7":"2","as_g71_g74":"2"},"46386":{"c_g74":"6","d_g1":"8","e_bg1":"7","ar_bg1t7":"7","as_g71_g74":"8"},"46935":{"c_g74":"0","d_g1":"8","e_bg1":"6","ar_bg1t7":"5","as_g71_g74":"1"},"47395":{"c_g74":"7","d_g1":"1","e_bg1":"7","ar_bg1t7":"9","as_g71_g74":"4"},"47461":{"c_g74":"1","d_g1":"2","e_bg1":"9","ar_bg1t7":"5","as_g71_g74":"3"},"48513":{"c_g74":"8","d_g1":"8","e_bg1":"7","ar_bg1t7":"1","as_g71_g74":"9"},"49071":{"c_g74":"9","d_g1":"1","e_bg1":"8","ar_bg1t7":"7","as_g71_g74":"6"},"49271":{"c_g74":"8","d_g1":"0","e_bg1":"8","ar_bg1t7":"0","as_g71_g74":"9"},"50550":{"c_g74":"2","d_g1":"4","e_bg1":"6","ar_bg1t7":"8","as_g71_g74":"6"},"52117":{"c_g74":"1","d_g1":"2","e_bg1":"1","ar_bg1t7":"8","as_g71_g74":"4"},"52157":{"c_g74":"3","d_g1":"3","e_bg1":"7","ar_bg1t7":"3","as_g71_g74":"9"},"52333":{"c_g74":"8","d_g1":"1","e_bg1":"0","ar_bg1t7":"6","as_g71_g74":"4"},"53192":{"c_g74":"2","d_g1":"6","e_bg1":"8","ar_bg1t7":"2","as_g71_g74":"1"},"53505":{"c_g74":"7","d_g1":"8","e_bg1":"0","ar_bg1t7":"","as_g71_g74":""},"54796":{"c_g74":"7","d_g1":"9","e_bg1":"0","ar_bg1t7":"2","as_g71_g74":"5"},"55025":{"c_g74":"4","d_g1":"2","e_bg1":"2","ar_bg1t7":"9","as_g71_g74":"9"},"55361":{"c_g74":"0","d_g1":"7","e_bg1":"6","ar_bg1t7":"","as_g71_g74":""},"55390":{"c_g74":"8","d_g1":"2","e_bg1":"8","ar_bg1t7":"","as_g71_g74":""},"55442":{"c_g74":"4","d_g1":"6","e_bg1":"3","ar_bg1t7":"7","as_g71_g74":"2"},"56708":{"c_g74":"5","d_g1":"9","e_bg1":"8","ar_bg1t7":"7","as_g71_g74":"9"},"56732":{"c_g74":"3","d_g1":"0","e_bg1":"2","ar_bg1t7":"5","as_g71_g74":"4"},"57880":{"c_g74":"1","d_g1":"6","e_bg1":"7","ar_bg1t7":"2","as_g71_g74":"3"},"58222":{"c_g74":"9","d_g1":"3","e_bg1":"9","ar_bg1t7":"4","as_g71_g74":"1"},"58437":{"c_g74":"3","d_g1":"6","e_bg1":"4","ar_bg1t7":"5","as_g71_g74":"0"},"58535":{"c_g74":"6","d_g1":"0","e_bg1":"2","ar_bg1t7":"6","as_g71_g74":"7"},"59915":{"c_g74":"5","d_g1":"0","e_bg1":"2","ar_bg1t7":"3","as_g71_g74":"3"},"61820":{"c_g74":"3","d_g1":"8","e_bg1":"2","ar_bg1t7":"","as_g71_g74":""},"62136":{"c_g74":"1","d_g1":"5","e_bg1":"4","ar_bg1t7":"","as_g71_g74":""},"62442":{"c_g74":"6","d_g1":"6","e_bg1":"2","ar_bg1t7":"0","as_g71_g74":"8"},"62640":{"c_g74":"6","d_g1":"7","e_bg1":"4","ar_bg1t7":"1","as_g71_g74":"8"},"62651":{"c_g74":"6","d_g1":"5","e_bg1":"0","ar_bg1t7":"","as_g71_g74":""},"62708":{"c_g74":"0","d_g1":"2","e_bg1":"6","ar_bg1t7":"2","as_g71_g74":"5"},"63261":{"c_g74":"3","d_g1":"4","e_bg1":"2","ar_bg1t7":"3","as_g71_g74":"8"},"63768":{"c_g74":"0","d_g1":"4","e_bg1":"7","ar_bg1t7":"8","as_g71_g74":"4"},"64464":{"c_g74":"8","d_g1":"1","e_bg1":"1","ar_bg1t7":"9","as_g71_g74":"3"},"64496":{"c_g74":"9","d_g1":"4","e_bg1":"0","ar_bg1t7":"0","as_g71_g74":"2"},"65018":{"c_g74":"2","d_g1":"4","e_bg1":"9","ar_bg1t7":"3","as_g71_g74":"6"},"65576":{"c_g74":"1","d_g1":"7","e_bg1":"1","ar_bg1t7":"","as_g71_g74":""},"65799":{"c_g74":"3","d_g1":"2","e_bg1":"4","ar_bg1t7":"8","as_g71_g74":"3"},"66256":{"c_g74":"1","d_g1":"4","e_bg1":"0","ar_bg1t7":"4","as_g71_g74":"7"},"66686":{"c_g74":"5","d_g1":"4","e_bg1":"0","ar_bg1t7":"0","as_g71_g74":"2"},"66954":{"c_g74":"9","d_g1":"7","e_bg1":"6","ar_bg1t7":"3","as_g71_g74":"3"},"67655":{"c_g74":"2","d_g1":"1","e_bg1":"1","ar_bg1t7":"3","as_g71_g74":"5"},"68333":{"c_g74":"9","d_g1":"5","e_bg1":"5","ar_bg1t7":"2","as_g71_g74":"1"},"68779":{"c_g74":"4","d_g1":"2","e_bg1":"1","ar_bg1t7":"","as_g71_g74":""},"69876":{"c_g74":"4","d_g1":"7","e_bg1":"7","ar_bg1t7":"","as_g71_g74":""},"70505":{"c_g74":"9","d_g1":"1","e_bg1":"5","ar_bg1t7":"6","as_g71_g74":"1"},"71680":{"c_g74":"0","d_g1":"9","e_bg1":"2","ar_bg1t7":"","as_g71_g74":""},"72578":{"c_g74":"7","d_g1":"8","e_bg1":"3","ar_bg1t7":"2","as_g71_g74":"1"},"72615":{"c_g74":"9","d_g1":"5","e_bg1":"3","ar_bg1t7":"6","as_g71_g74":"7"},"73461":{"c_g74":"6","d_g1":"3","e_bg1":"5","ar_bg1t7":"2","as_g71_g74":"8"},"74093":{"c_g74":"8","d_g1":"3","e_bg1":"6","ar_bg1t7":"6","as_g71_g74":"6"},"74197":{"c_g74":"2","d_g1":"6","e_bg1":"8","ar_bg1t7":"1","as_g71_g74":"0"},"74268":{"c_g74":"2","d_g1":"6","e_bg1":"8","ar_bg1t7":"7","as_g71_g74":"5"},"74299":{"c_g74":"2","d_g1":"1","e_bg1":"3","ar_bg1t7":"","as_g71_g74":""},"74522":{"c_g74":"4","d_g1":"1","e_bg1":"0","ar_bg1t7":"3","as_g71_g74":"9"},"74580":{"c_g74":"7","d_g1":"0","e_bg1":"6","ar_bg1t7":"6","as_g71_g74":"3"},"74592":{"c_g74":"1","d_g1":"4","e_bg1":"0","ar_bg1t7":"1","as_g71_g74":"4"},"74906":{"c_g74":"3","d_g1":"9","e_bg1":"6","ar_bg1t7":"5","as_g71_g74":"1"},"75140":{"c_g74":"4","d_g1":"1","e_bg1":"6","ar_bg1t7":"8","as_g71_g74":"2"},"75257":{"c_g74":"0","d_g1":"9","e_bg1":"8","ar_bg1t7":"0","as_g71_g74":"1"},"75346":{"c_g74":"3","d_g1":"8","e_bg1":"8","ar_bg1t7":"0","as_g71_g74":"3"},"75801":{"c_g74":"2","d_g1":"4","e_bg1":"9","ar_bg1t7":"1","as_g71_g74":"7"},"76406":{"c_g74":"8","d_g1":"5","e_bg1":"2","ar_bg1t7":"5","as_g71_g74":"5"},"77115":{"c_g74":"4","d_g1":"8","e_bg1":"6","ar_bg1t7":"9","as_g71_g74":"0"},"77514":{"c_g74":"0","d_g1":"9","e_bg1":"4","ar_bg1t7":"9","as_g71_g74":"0"},"77552":{"c_g74":"0","d_g1":"0","e_bg1":"0","ar_bg1t7":"9","as_g71_g74":"2"},"78555":{"c_g74":"5","d_g1":"6","e_bg1":"6","ar_bg1t7":"2","as_g71_g74":"5"},"78723":{"c_g74":"8","d_g1":"4","e_bg1":"5","ar_bg1t7":"5","as_g71_g74":"6"},"79247":{"c_g74":"0","d_g1":"5","e_bg1":"7","ar_bg1t7":"4","as_g71_g74":"9"},"79725":{"c_g74":"2","d_g1":"8","e_bg1":"6","ar_bg1t7":"1","as_g71_g74":"3"},"80129":{"c_g74":"8","d_g1":"9","e_bg1":"6","ar_bg1t7":"8","as_g71_g74":"0"},"80973":{"c_g74":"4","d_g1":"8","e_bg1":"6","ar_bg1t7":"1","as_g71_g74":"1"},"82239":{"c_g74":"9","d_g1":"2","e_bg1":"5","ar_bg1t7":"3","as_g71_g74":"7"},"83185":{"c_g74":"1","d_g1":"6","e_bg1":"2","ar_bg1t7":"8","as_g71_g74":"6"},"83230":{"c_g74":"0","d_g1":"","e_bg1":"","ar_bg1t7":"9","as_g71_g74":"8"},"83662":{"c_g74":"3","d_g1":"1","e_bg1":"4","ar_bg1t7":"9","as_g71_g74":"2"},"84396":{"c_g74":"8","d_g1":"4","e_bg1":"4","ar_bg1t7":"4","as_g71_g74":"5"},"84575":{"c_g74":"8","d_g1":"8","e_bg1":"8","ar_bg1t7":"2","as_g71_g74":"9"},"84757":{"c_g74":"8","d_g1":"3","e_bg1":"4","ar_bg1t7":"7","as_g71_g74":"6"},"84826":{"c_g74":"2","d_g1":"8","e_bg1":"5","ar_bg1t7":"1","as_g71_g74":"3"},"85867":{"c_g74":"7","d_g1":"1","e_bg1":"8","ar_bg1t7":"8","as_g71_g74":"6"},"87661":{"c_g74":"3","d_g1":"5","e_bg1":"2","ar_bg1t7":"0","as_g71_g74":"1"},"87694":{"c_g74":"0","d_g1":"2","e_bg1":"1","ar_bg1t7":"1","as_g71_g74":"2"},"88286":{"c_g74":"8","d_g1":"4","e_bg1":"6","ar_bg1t7":"7","as_g71_g74":"3"},"90207":{"c_g74":"2","d_g1":"6","e_bg1":"4","ar_bg1t7":"","as_g71_g74":""},"90353":{"c_g74":"1","d_g1":"5","e_bg1":"1","ar_bg1t7":"7","as_g71_g74":"8"},"90427":{"c_g74":"2","d_g1":"3","e_bg1":"5","ar_bg1t7":"4","as_g71_g74":"9"},"90580":{"c_g74":"2","d_g1":"4","e_bg1":"4","ar_bg1t7":"3","as_g71_g74":"1"},"90956":{"c_g74":"5","d_g1":"8","e_bg1":"3","ar_bg1t7":"4","as_g71_g74":"1"},"91089":{"c_g74":"4","d_g1":"4","e_bg1":"2","ar_bg1t7":"8","as_g71_g74":"5"},"91245":{"c_g74":"4","d_g1":"3","e_bg1":"1","ar_bg1t7":"0","as_g71_g74":"8"},"91484":{"c_g74":"6","d_g1":"4","e_bg1":"2","ar_bg1t7":"0","as_g71_g74":"3"},"91988":{"c_g74":"9","d_g1":"0","e_bg1":"5","ar_bg1t7":"13","as_g71_g74":"-1"},"92957":{"c_g74":"6","d_g1":"5","e_bg1":"2","ar_bg1t7":"","as_g71_g74":""},"93758":{"c_g74":"7","d_g1":"7","e_bg1":"6","ar_bg1t7":"9","as_g71_g74":"8"},"94495":{"c_g74":"2","d_g1":"9","e_bg1":"1","ar_bg1t7":"","as_g71_g74":""},"94540":{"c_g74":"4","d_g1":"1","e_bg1":"6","ar_bg1t7":"8","as_g71_g74":"9"},"94818":{"c_g74":"7","d_g1":"4","e_bg1":"9","ar_bg1t7":"2","as_g71_g74":"8"},"95946":{"c_g74":"8","d_g1":"5","e_bg1":"9","ar_bg1t7":"6","as_g71_g74":"0"},"96768":{"c_g74":"0","d_g1":"6","e_bg1":"1","ar_bg1t7":"8","as_g71_g74":"9"},"96894":{"c_g74":"5","d_g1":"6","e_bg1":"3","ar_bg1t7":"2","as_g71_g74":"6"},"97281":{"c_g74":"5","d_g1":"9","e_bg1":"2","ar_bg1t7":"8","as_g71_g74":"5"},"97315":{"c_g74":"3","d_g1":"3","e_bg1":"1","ar_bg1t7":"9","as_g71_g74":"4"},"97403":{"c_g74":"1","d_g1":"5","e_bg1":"8","ar_bg1t7":"7","as_g71_g74":"7"},"99369":{"c_g74":"1","d_g1":"1","e_bg1":"3","ar_bg1t7":"","as_g71_g74":""},"03372":{"c_g74":"1","d_g1":"5","e_bg1":"8","ar_bg1t7":"4","as_g71_g74":"5"},"01939":{"c_g74":"8","d_g1":"0","e_bg1":"7","ar_bg1t7":"","as_g71_g74":""},"00000":{"c_g74":"","d_g1":"","e_bg1":"","ar_bg1t7":"7","as_g71_g74":"1"},"05901":{"c_g74":"","d_g1":"","e_bg1":"","ar_bg1t7":"4","as_g71_g74":"3"},"00974":{"c_g74":"9","d_g1":"2","e_bg1":"9","ar_bg1t7":"1","as_g71_g74":"1"},"00239":{"c_g74":"8","d_g1":"6","e_bg1":"4","ar_bg1t7":"7","as_g71_g74":"6"},"02583":{"c_g74":"8","d_g1":"9","e_bg1":"1","ar_bg1t7":"9","as_g71_g74":"2"},"04493":{"c_g74":"7","d_g1":"4","e_bg1":"6","ar_bg1t7":"7","as_g71_g74":"0"},"01681":{"c_g74":"0","d_g1":"6","e_bg1":"8","ar_bg1t7":"","as_g71_g74":""},"00132":{"c_g74":"0","d_g1":"3","e_bg1":"7","ar_bg1t7":"5","as_g71_g74":"3"},"02761":{"c_g74":"2","d_g1":"0","e_bg1":"0","ar_bg1t7":"5","as_g71_g74":"7"},"08798":{"c_g74":"8","d_g1":"2","e_bg1":"4","ar_bg1t7":"4","as_g71_g74":"8"},"03729":{"c_g74":"6","d_g1":"7","e_bg1":"6","ar_bg1t7":"8","as_g71_g74":"8"},"06503":{"c_g74":"9","d_g1":"5","e_bg1":"2","ar_bg1t7":"7","as_g71_g74":"8"},"02803":{"c_g74":"0","d_g1":"8","e_bg1":"0","ar_bg1t7":"7","as_g71_g74":"7"},"00002":{"c_g74":"3","d_g1":"2","e_bg1":"9","ar_bg1t7":"6","as_g71_g74":"0"},"05966":{"c_g74":"7","d_g1":"2","e_bg1":"0","ar_bg1t7":"0","as_g71_g74":"5"},"08225":{"c_g74":"2","d_g1":"6","e_bg1":"6","ar_bg1t7":"4","as_g71_g74":"2"},"08811":{"c_g74":"8","d_g1":"9","e_bg1":"7","ar_bg1t7":"6","as_g71_g74":"8"},"08672":{"c_g74":"1","d_g1":"0","e_bg1":"0","ar_bg1t7":"8","as_g71_g74":"9"},"03493":{"c_g74":"0","d_g1":"5","e_bg1":"8","ar_bg1t7":"","as_g71_g74":""},"00081":{"c_g74":"6","d_g1":"5","e_bg1":"1","ar_bg1t7":"5","as_g71_g74":"4"},"06363":{"c_g74":"5","d_g1":"4","e_bg1":"5","ar_bg1t7":"1","as_g71_g74":"3"}},"tinh_g1cn_by_mon_gdb":{"10059":"7","10593":"9","11251":"0","11965":"1","12050":"6","12456":"2","13221":"6","13312":"4","15296":"1","15525":"7","15877":"1","16342":"2","17108":"7","18840":"8","19052":"3","19654":"9","22493":"5","22738":"5","23488":"4","27234":"5","27335":"2","28021":"0","28448":"2","28997":"4","29274":"5","31409":"9","31894":"4","32372":"5","33629":"3","34071":"8","34990":"9","35024":"5","35644":"4","35675":"8","36910":"2","36917":"4","37573":"5","37642":"0","38287":"4","39128":"7","40273":"3","40432":"0","40750":"9","40957":"4","41066":"5","42932":"4","43030":"8","43249":"2","43497":"8","44465":"0","45071":"9","46386":"3","46935":"8","47395":"7","47461":"7","47592":"2","48513":"7","49271":"3","50550":"4","52157":"7","53192":"5","53505":"9","54796":"1","55025":"2","55361":"0","55390":"7","56708":"1","56732":"0","57880":"8","58437":"7","58535":"6","62136":"8","62640":"8","62651":"4","62708":"9","63261":"6","64464":"8","64496":"6","65018":"3","65799":"5","66256":"3","66686":"6","66954":"5","67655":"2","68333":"0","69876":"3","70505":"5","71680":"7","72578":"3","73461":"9","74093":"2","74197":"7","74268":"5","74299":"8","74522":"7","74580":"3","74906":"5","75140":"8","75257":"4","75801":"5","76406":"3","77115":"0","77514":"6","77552":"1","78555":"4","78723":"9","79247":"6","79725":"9","80129":"8","82239":"2","83662":"3","84396":"3","84575":"9","84826":"2","87661":"8","88286":"2","90207":"5","90353":"6","90427":"7","90580":"9","91089":"6","91988":"5","92957":"7","94818":"8","95946":"7","96768":"2","97281":"9","97315":"0","97403":"8","99369":"3","01939":"5","00000":"5","05901":"2","00974":"8","00239":"0","02583":"3","04493":"3","01681":"6","00132":"3","02761":"5","08798":"9","03729":"9","06503":"8","02803":"5","00002":"6","05966":"2","08225":"8"}};
+function sections11(b){
+ const groups={'Tổng':[],'Chạm':[],'Bộ':[],'Dàn':[]};
+ const seq=(a,z)=>Array.from({length:z-a+1},(_,i)=>a+i);
+ function add(k,title,src,cols,filter,heads){
+ let t=b[src],index=cols||seq(0,t.h.length-1),v={title,h:heads||index.map(j=>t.h[j]),r:[],bg:[]};
+ t.r.forEach((row,i)=>{
+ if(filter&&!filter(row,i))return;
+ v.r.push(index.map(j=>row[j]));
+ v.bg.push(index.map(j=>t.colors?.[i+1]?.[j]||({1:'FFFF00',2:'85E3BC',3:'FFC4AD',4:'C9E4FF'}[t.marks[i+','+j]])||''))
+ });groups[k].push(v);return v
+ }
+ for(let k of Object.keys(groups)){
+ const stats=add(k,k==='Dàn'?'Tất cả dàn':k==='Bộ'?'15 bộ':k+' 0–9',k==='Dàn'?k:'TK '+k,[0,2,1,3,4,5,6,7,9,8],(r,i)=>k!=='Tổng'||i<10);
+ stats.h[0]=k;stats.h[8]='Các số trong '+k.toLowerCase();
+ }
+ add('Tổng','Tổng bóng','TK Tổng',[0,2,1,3,4,5,6,7,9,8],(r,i)=>i>=10);
+ add('Tổng','Tổng nối ngày','tính',[25,50,51,52,53,54,27,55]);
+ add('Tổng','Tổng theo tuần','tính',[25,56,38,39,40,26,57,58,41,47,42,37]);
+ add('Tổng','35 cột tổng','tổng',[41,...seq(0,40).filter(j=>j%6!==5)]);
+ add('Tổng','Đặc biệt tuần','Tuần');
+ add('Tổng','Tổng từng ngày','Pascal',[0,1,2,3,7,9,10,11,13,14]);
+ add('Chạm','35 cột chạm','Chạm 35');
+ add('Chạm','Chạm theo tuần','chạm',[68,...seq(0,50)]);
+ add('Chạm','Chạm cộng dồn','chạm',[68,...seq(58,67)]);
+ add('Chạm','Chạm G1 và T5','tính',[25,36,48,49]);
+ add('Chạm','Pascal tuần','chạm',[68,...seq(69,75)]);
+ add('Chạm','Pascal ngày','Pascal',[0,1,4,5,6,7]);
+ add('Chạm','Đặc biệt tuần','Tuần');
+ let v=add('Bộ','Ghép bộ tuần','bộ',[3,0,12,13,14,15,16,17,...seq(19,25)]);
+ v.h=v.h.map((x,i)=>i?'AMNOPQRTUVWXYZ'[i-1]+' · '+x:x);
+ add('Bộ','Bộ đuôi T2–CN','Tuần').r.forEach(row=>{for(let j=1;j<8;j++)row[j]=row[j]?getBo8So(row[j].slice(-2)):''});
+ add('Bộ','Ghép 10 giải','Ghép');
+ add('Bộ','Bộ từng ngày','Pascal',[0,1,2,8]);
+ add('Dàn','Lịch tháng','Lịch tháng',[0,1,2,3,4]);
+ add('Dàn','Theo dõi 50 kỳ','Dàn 50 kỳ',[0,1,2,53,...seq(3,52)]);
+ add('Dàn','Chu kỳ gốc','Chu kỳ',[1,9,3,2,6,7,4,5,8,0,10]);
+ for(let k of Object.keys(groups)){
+ add(k,'Mốc và lịch sử','Chi tiết tổng',[1,5,4,2,3,6,7,0,8],r=>({'Tổng':['Tổng','Tổng và bóng'],'Chạm':['Chạm'],'Bộ':['Bộ'],'Dàn':['Dàn khác','Dàn 5 số','Chạm và tổng']})[k].includes(r[0]));
+ add(k,'Trùng hoặc gan','Đối chiếu',[1,3,2,4,5,6,7,8,11,9,10],r=>r[0]===k);
+ }
+ add('Bộ','Chi tiết ghép','Chi tiết bộ',[0,1,2,3,4,5,6,8,10,9,7]);
+ return groups
+}
+function pack11(b){
+ let result={'Tổng kết nuôi':b['Tổng kết nuôi']},groups=sections11(b);
+ for(let [name,ss] of Object.entries(groups)){
+ let n=Math.max(...ss.map(s=>s.h.length)),rows=[],colors=[],nav=[],heads=[],bar=({'Tổng':'B4DB89','Chạm':'93C5ED','Bộ':'F4B083','Dàn':'FFD45B'})[name];
+ function push(row,c){rows.push(row.concat(Array(n-row.length).fill('')));colors.push(c.concat(Array(n-c.length).fill('FFFFFF')))}
+ push([name+'  •  Mục lục','Dòng','Bấm tên mục'],Array(n).fill(bar));
+ ss.forEach((s,i)=>push([s.title,'',s.r.length+' dòng'],[i%2?'E2EFF7':'EDF5E5','FFF2CC','F0F4F6']));
+ for(let [i,s] of ss.entries()){
+ let line=rows.length+2;nav.push(line);rows[i+1][1]=line;heads.push(line);
+ push([],[]);push([s.title,...s.h.slice(1)],Array(s.h.length).fill(bar));rows[rows.length-1][0]=s.title+'\n'+s.h[0];
+ s.r.forEach((r,u)=>push(r,r.map((x,j)=>s.bg[u][j]||(u%2?'EDF4F8':'FFFFFF'))))
+ }
+ result[name]={h:rows[0],r:rows.slice(1),colors,nav,heads}
+ }
+ result['tính']={h:b['tính'].h.slice(0,17),r:b['tính'].r.slice(0,33).map(r=>r.slice(0,17)),colors:b['tính'].colors.slice(0,34).map(r=>r.slice(0,17))};
+ result.KET_QUA=b.KET_QUA;
+ return result
+}
+
+const oldNames={"chạm": {"0": "d+e (T2)", "1": "d-e (T2)", "2": "d+e (G7-4)", "3": "d+e(g1)", "4": "b(g1)", "5": "b(T2)", "6": "c(T2)", "7": "a+b T2", "8": "c+d T2", "9": "eT2+aT3", "10": "b(T3)", "11": "c(T3)", "12": "d+e(T3)", "13": "d-e(T3)", "14": "a+b(T3)", "15": "c+d T3", "16": "eT3+aT4", "17": "b(t4)", "18": "c(t4)", "19": "d+e", "20": "d-e", "21": "a+b t4", "22": "c+d T4", "23": "eT4+aT5", "24": "b(t5)", "25": "c(t5)", "26": "e+d(t5)", "27": "e-d(t5)", "28": "a+b t5", "29": "c+d T5", "30": "eT5+aT6", "31": "b(t6)", "32": "c(t6)", "33": "e+d(t6)", "34": "e-d(t6)", "35": "a+b t6", "36": "c+d T6", "37": "eT6+aT7", "38": "b(t7)", "39": "c(t7)", "40": "e+d(t7)", "41": "e-d(t7)", "42": "a+b t7", "43": "c+d T7", "44": "eT7+aTcn", "45": "b(cn)", "46": "c(cn)", "47": "e+d(cn)", "48": "e-d(cn)", "49": "a+b cn", "50": "c+d CN", "58": "tong c T4", "59": "tổng c T7", "60": "tổng c(cn)", "61": "e+1(t5)", "62": "e-1(T6)", "63": "b(G1-T7)", "64": "b(g7-1)+a(g7-4)", "65": "d(cn)+d+..d(t7)", "66": "b(t2)+....+b(cn)", "67": "c(t2)+...+c(cn)", "69": "T2", "70": "T3", "71": "T4", "72": "T5", "73": "T6", "74": "T7", "75": "CN"}, "tính": {"1": "ngày", "26": "Tổng(3N) T5", "27": "Tổng(eT7+aCN)", "36": "chạm(a+b G1CN)", "37": "tong(a+b G1CN)", "38": "tổng C(T3)", "39": "tong(b+c)T3", "40": "tong(c+d)T3", "41": "tong (C&D) T5", "42": "tong (C&D) T6", "47": "tong c T5", "48": "Cham C T5", "49": "chạm (a+b) db t5"}, "bộ": {"0": "A(g1)-E(db) T2", "12": "e(T7)-a(Cn)", "13": "C(DbCN) ghép (abcd g5-6CN) Đánh bộ", "14": "C(DbT7) ghép (abcd g5-6T7) Đánh bộ", "15": "x(xxx)x CN", "16": "ab±1 (CN)", "17": "CD±1 ( CN)"}, "names": {"7": "dần dậu tí tỵ", "10": "hiệu 0,1", "12": "/3", "14": "/3=2", "16": "/3=1", "18": "0-5", "20": "1_6", "22": "2_7", "24": "3_8", "25": "4_9", "27": "CC", "29": "LL", "31": "CL"}};
+function classic12(src){
+ let w={},date=src.KET_QUA.r[0][0];
+ for(let k of ['chạm','tính','tổng','bộ']){w[k]=JSON.parse(JSON.stringify(src[k]));Object.assign(w[k].h,oldNames[k]||{})}
+ let c=w['chạm'],t=w['tính'],s=w['tổng'],b=w['bộ'];
+ const days12=['T2','T3','T4','T5','T6','T7','CN'];
+ c.h.splice(51,7,...days12);c.h[68]='Tuần từ';
+ t.h.splice(17,4,'Max','Tên dàn','Số con','Chưa Ra');t.h.splice(29,7,...days12);
+ t.h[41]='C&D T5';t.h[42]='C&D T6';t.h[43]='Tổng (C+D) T6';t.h[26]='BCD T5 · 3 ngày';
+ t.h[2]='Số gốc';t.h[21]='Các số trong dàn';t.h[59]='Nguồn dàn';
+ t.r.forEach((r,i)=>{r.fill('',17,22);r[59]='';t.colors[i+1].fill('FFFFFF',17,22)});
+ let next=45;
+ src['Chu kỳ'].r.forEach(r=>{
+ let ref=r[1].match(/^Cột T(\d+)/),j=ref?Number(ref[1]):next++,d=t.r[j-2];
+ d.splice(17,5,r[9],oldNames.names[j]||r[1].replace(/^Cột T\d+:?\s*/,''),r[2],r[3],r[8]);d[59]=r[1];
+ t.colors[j-1].fill((ref?Number(ref[1])%4<=1:j%2)?'FFC000':'92D050',17,21);
+ t.colors[j-1][21]='E2F0D9';
+ });
+ t.r[0][17]='chu kỳ';t.r[0][18]=date;
+ b.h[3]='Tuần từ';b.h.splice(4,8,'bo so','Max','chua ra','Các số trong bộ','Gần nhất','Đuôi','Số con','Số nguồn');
+ b.h.splice(19,7,...days12.map(d=>d+' C ghép bộ DB'));
+ src['TK Bộ'].r.forEach((r,i)=>{b.r[i].splice(4,8,r[0].slice(-2),r[2],r[1],r[9],r[4],r[5],r[9].split(', ').length,r[6]);b.colors[i+1].fill(i%2?'FCE4D6':'BDD7EE',4,12);b.colors[i+1][4]='00B0F0'});
+ let v={h:Array(49).fill(''),r:[],colors:[]};v.h[0]='Chạm';v.h[41]='Tuần từ';v.h[42]='Đặc biệt';v.colors.push(Array(49).fill('BDD7EE'));
+ let h=Array(49).fill('');days12.forEach((d,j)=>{h[6*j]=d;h[42+j]=d});h[41]='Thứ hai';
+ v.r.push(h);v.colors.push(Array(49).fill('C6E0B4'));
+ let mat=src['Chạm 35'];
+ mat.r.forEach((r,i)=>{let a=Array(49).fill(''),cl=Array(49).fill('FFFFFF');
+ for(let j=0;j<35;j++){let ix=j+Math.floor(j/5);a[ix]=r[j+1];cl[ix]=mat.colors[i+1][j+1]}
+ a.splice(41,8,...src['Tuần'].r[i]);v.r.push(a);v.colors.push(cl)});
+ let f=Array(s.h.length).fill('');f[0]='TỔNG Đúng(khê nhất 12 tuần)';f[41]='Tuần từ';f[42]='Đặc biệt';f[49]='Max';f[50]='Dàn';f[51]='Chưa Ra';f[53]='TỔNG bóng';f[57]='Chạm + Tổng';f[71]='Bộ';
+ let body=[s.h.slice(),...s.r.map(r=>r.slice())],ss=src['tổng'].r;
+ s.h=f;s.r=body;s.colors.unshift(Array(f.length).fill('D9EAF7'));
+ body[0].splice(0,49,...h);body[0].fill('',49);
+ body[0].splice(53,7,'max','cham','ngay','','Max','Dàn','Chưa Ra');
+ body[0].splice(61,13,'Dàn khác','Số con','Max','Chưa Ra','Max bóng','Tổng + bóng','ngay','Max','Tổng','ngay','max','bo','chua ra');
+ body[0].splice(74,3,'Số C,T','Dàn khác','Số trong bộ');
+ for(let i=0;i<ss.length;i++){
+ let r=body[i+1],q=ss[i];r.splice(53,3,...q.slice(68,71));r[56]='';r.splice(68,3,...q.slice(53,56));
+ }
+ body.forEach((r,i)=>{r.fill('',49,52);if(i>=1)r.fill('',57,60)});
+ let addresses=src['Chi tiết tổng'].r.filter(r=>r[0]==='Dàn 5 số');
+ for(let r of addresses){let dest=Number(r[1].match(/AY(\d+)/)?.[1]||(/BO21/.test(r[1])?18:19));body[dest-2].splice(49,3,r[5],r[8],r[4])}
+ for(let j=0;j<10;j++){let dest=j===1?3:j===0?11:10+j;body[dest-2].splice(57,3,...ss[j].slice(57,60))}
+ for(let i=1;i<body.length;i++)body[i][74]=ss.find(q=>q[58]&&q[58]===body[i][58])?.[74]||'';
+ let oldpos=[3,11,12,13,14,15,16,17,18,19];
+ body.slice(1).forEach(r=>{r.fill('',53,57);r.fill('',71,74);r[76]=''});
+ oldpos.forEach((row,i)=>body[row-2].splice(53,3,...ss[i].slice(68,71)));
+ body[18].splice(53,5,'ngay','max bong','max','tong','ngay');
+ for(let i=0;i<10;i++){let q=ss[i];body[19+i].splice(53,5,q[67],q[65],q[53],q[54],q[55])}
+ let refs={'02':3,'01':11,'03':21,'04':22,'12':23,'13':24,'14':25,'23':26,'24':27,'34':28,'11':29,'00':30,'22':31,'33':32,'44':33};
+ for(let q of ss.slice(0,15)){let dest=body[refs[q[72]]-2];dest.splice(71,3,...q.slice(71,74));dest[76]=q[76]}
+ w.Trang_tính5=v;
+ for(let k of ['Dàn','Tổng kết nuôi','Chi tiết bộ','Dàn 50 kỳ','KET_QUA'])w[k]=src[k];
+ return w
+}
+
+function track14(b){
+ let h=['Mục theo dõi','Ngày chưa về','Kỳ chưa về','Max (kỳ)','Gần nhất','Đuôi','Nguồn','Gan / Max','Trạng thái','Các số'],now=b.KET_QUA.r[0][0];
+ let r=['TK Chạm','TK Tổng','TK Bộ','Dàn'].flatMap(k=>b[k].r.map(a=>[a[0],/^\d\d\//.test(a[4])?Math.round((parseVNDate(now)-parseVNDate(a[4]))/86400000):'',a[1],a[2],a[4],a[5],a[6],a[3],a[7],a[9]])).sort((a,b)=>b[2]-a[2]||b[6]-a[6]);
+ return {h,r,colors:[h.map(()=>'145366'),...r.map((a,i)=>h.map((v,j)=>j===1||j===2?a[2]>=15?'FFE599':a[2]?'D9EAF7':'B9EACD':j===6&&a[6]>=2?'B9EACD':i%2?'EBF4F7':'FFFFFF'))]}
+}
+function limit14(a,n){
+ let cutoff=shift(a.KET_QUA.r[0][0],1-n),ok=d=>parseVNDate(d)>=parseVNDate(cutoff);
+ let weeks=100;
+ for(let k of ['chạm','tính','tổng','Trang_tính5','bộ']){
+ let t=a[k],len=weeks+Number(['tổng','Trang_tính5'].includes(k));
+ if(k==='tính')len=Math.max(123,len);
+ for(let i=weeks;i<t.r.length;i++)if(k==='tính'){t.r[i].fill('',25);t.r[i].fill('',0,3)};
+ t.r=t.r.slice(0,len);t.colors=t.colors.slice(0,len+1)
+ }
+ for(let k of ['Chi tiết bộ','KET_QUA']){let t=a[k];t.r=t.r.filter(r=>ok(r[0]));if(t.colors)t.colors=t.colors.slice(0,t.r.length+1)}
+ return a
+}
+function old18(m){
+ let b=tables(m,sourceXS),sum=track14(b),a=classic12(b);
+ let hist=a.KET_QUA.r.slice();limit14(a,360);
+ a['Tổng kết nuôi']=sum;
+ a['KQ tuần']=week16(a['chạm']);
+
+ for(let k of ['chạm','KQ tuần'])for(let row of a[k].r)for(let j of (k==='chạm'?[58,59,60]:[8,9,10]))if(row[j]!=='')row[j]=fmt18(row[j]);
+ a['LuuCu']={h:a.KET_QUA.h,r:hist.slice(a.KET_QUA.r.length),marks:{}};
+ return a
+}
+
+function week16(c){
+ const h=['Tuần từ','T2','T3','T4','T5','T6','T7','CN','BG · c T4','BH · c T7','BI · c CN'];
+ return {h,r:c.r.slice(0,100).map(r=>[r[68],...r.slice(51,61)]),colors:[h.map(()=>'145366'),...c.r.slice(0,100).map((r,i)=>[i%2?'E2EEF9':'D2E5F5',...Array(7).fill(i%2?'EFF5FC':'FFFFFF'),...c.colors[i+1].slice(58,61)])]}
+}
+
+function fmt18(x){return String(x)+'('+((Number(x)+5)%10)+')'}
+const right19=[["Max", "Dàn", "Chưa Ra", "", "TỔNG bóng", "", "", "", "Chạm + Tổng", "", "", "", "", "", "", "", "", "", "", "", "", "", "Bộ", "", "", "", "", ""], [122, "11, 31, 51, 71, 91", 2, "", "max", "cham", "ngay", "", "Max", "Dàn", "Chưa Ra", "", "Dàn khác", "Số con", "Max", "Chưa Ra", "Max bóng", "Tổng + bóng", "ngay", "Max", "Tổng", "ngay", "max", "bo", "chua ra", "Số C,T", "Dàn khác", "Số trong bộ"], [172, "13, 33, 53, 73, 93", 30, "", 40, "0", 1, "", 21, "C1,T1", 2, "", "BJ2", 74, 4, 1, 39, "0 + 5", 0, 67, "0", 0, 63, "02", 10, "01, 10, 11, 12, 21, 13, 31, 14, 41, 15, 51, 16, 61, 17, 71, 18, 81, 19, 91, 29, 92, 38, 83, 47, 74, 56, 65", "00, 01, 02, 03, 05, 08, 09, 10, 11, 14, 15, 16, 17, 19, 20, 21, 22, 24, 27, 29, 30, 31, 32, 33, 34, 36, 38, 39, 40, 41, 42, 43, 44, 45, 48, 49, 50, 51, 52, 54, 55, 56, 57, 59, 61, 62, 63, 64, 65, 67, 68, 71, 72, 73, 74, 75, 76, 77, 78, 81, 82, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 96, 97, 99", "02, 07, 20, 25, 52, 57, 70, 75"], [160, "15, 35, 55, 75, 95", 21, "", 41, "1", 2, "", 23, "C0,T0", 0, "", "BJ28", 26, 20, 0, 28, "1 + 6", 4, 72, "1", 27, "", "", "", "", "04, 06, 07, 12, 13, 18, 23, 25, 26, 28, 35, 37, 46, 47, 53, 58, 60, 66, 69, 70, 79, 80, 83, 94, 95, 98", ""], [99, "17, 37, 57, 77, 97", 0, "", 50, "2", 7, "", 29, "C2,T2", 2, "", "BB31", 50, 15, 1, 29, "2 + 7", 2, 85, "2", 2, "", "", "", "", "01, 02, 03, 05, 08, 10, 11, 14, 15, 16, 17, 18, 19, 21, 22, 24, 28, 29, 30, 31, 32, 33, 35, 38, 40, 41, 44, 45, 48, 50, 53, 55, 58, 59, 65, 67, 69, 70, 71, 75, 79, 80, 83, 84, 88, 89, 91, 92, 93, 94", ""], [110, "19, 39, 59, 79, 99", 13, "", 33, "3", 0, "", 26, "C3,T3", 0, "", "BG31", 50, 25, 0, 23, "3 + 8", 1, 78, "3", 6, "", "", "", "", "00, 04, 06, 07, 09, 12, 13, 20, 23, 25, 26, 27, 34, 36, 37, 39, 42, 43, 46, 47, 49, 51, 52, 54, 56, 57, 60, 61, 62, 63, 64, 66, 68, 72, 73, 74, 76, 77, 78, 81, 82, 85, 86, 87, 90, 95, 96, 97, 98, 99", ""], [124, "03, 23, 43, 63, 83", 7, "", 41, "4", 8, "", 32, "C4,T4", 5, "", "BJ40", 32, 21, 1, 41, "4 + 9", 5, 63, "4", 5, "", "", "", "", "06, 07, 08, 09, 16, 17, 18, 19, 23, 24, 25, 26, 33, 34, 35, 36, 56, 57, 58, 59, 66, 67, 68, 69, 73, 74, 75, 76, 83, 84, 85, 86", ""], [195, "01, 21, 41, 61, 81", 18, "", 50, "5", 4, "", 37, "C5,T5", 4, "", "BQ40", 30, 19, 0, "", "", "", 59, "5", 7, "", "", "", "", "03, 05, 07, 13, 15, 17, 23, 25, 27, 33, 35, 37, 43, 45, 47, 53, 55, 57, 63, 65, 67, 73, 75, 77, 83, 85, 87, 93, 95, 97", ""], [134, "05, 25, 45, 65, 85", 6, "", 35, "6", 9, "", 27, "C6,T6", 4, "", "", "", "", "", "", "", "", 69, "6", 4, "", "", "", "", "", ""], [192, "07, 27, 47, 67, 87", 52, "", 36, "7", 0, "", 21, "C7,T7", 0, "", "", "", "", "", "", "", "", 58, "7", 9, "", "", "", "", "", ""], [104, "09, 29, 49, 69, 89", 8, "", 43, "8", 1, "", 34, "C8,T8", 1, "", "", "", "", "", "", "", "", 68, "8", 1, 65, "01", 4, "00, 01, 10, 02, 20, 03, 30, 04, 40, 05, 50, 06, 60, 07, 70, 08, 80, 09, 90, 19, 91, 28, 82, 37, 73, 46, 64, 55", "", "01, 06, 10, 15, 51, 56, 60, 65"], [115, "10, 30, 50, 70, 90", 56, "", 43, "9", 8, "", 27, "C9,T9", 8, "", "", "", "", "", "", "", "", 92, "9", 32, "", "", "", "02, 20, 12, 21, 22, 23, 32, 24, 42, 25, 52, 26, 62, 27, 72, 28, 82, 29, 92, 11, 66, 39, 93, 48, 84, 57, 75", "", ""], [144, "12, 32, 52, 72, 92", 15, "", "ngay", "max bong", "max", "tong", "ngay", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "03, 30, 13, 31, 23, 32, 33, 34, 43, 35, 53, 36, 63, 37, 73, 38, 83, 39, 93, 12, 21, 49, 94, 58, 85, 67, 76", "", ""], [137, "14, 34, 54, 74, 94", 17, "", 0, 39, 67, "0", 0, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "04, 40, 14, 41, 24, 42, 34, 43, 44, 45, 54, 46, 64, 47, 74, 48, 84, 49, 94, 13, 31, 22, 59, 95, 68, 86, 77", "", ""], [113, "16, 36, 56, 76, 96", 9, "", 4, 28, 72, "1", 27, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "05, 50, 15, 51, 25, 52, 35, 53, 45, 54, 55, 56, 65, 57, 75, 58, 85, 59, 95, 14, 41, 23, 32, 69, 96, 78, 87", "", ""], [186, "18, 38, 58, 78, 98", 25, "", 2, 29, 85, "2", 2, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "06, 60, 16, 61, 26, 62, 36, 63, 46, 64, 56, 65, 66, 67, 76, 68, 86, 69, 96, 15, 51, 24, 42, 33, 88, 79, 97", "", ""], [118, "11, 13, 15, 17, 19", 2, "", 1, 23, 78, "3", 6, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "07, 70, 17, 71, 27, 72, 37, 73, 47, 74, 57, 75, 67, 76, 77, 78, 87, 79, 97, 16, 61, 25, 52, 34, 43, 89, 98", "", ""], [111, "31, 33, 35, 37, 39", 0, "", 5, 41, 63, "4", 5, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "08, 80, 18, 81, 28, 82, 38, 83, 48, 84, 58, 85, 68, 86, 78, 87, 88, 89, 98, 17, 71, 26, 62, 35, 53, 44, 99", "", ""], [155, "51, 53, 55, 57, 59", 4, "", "", "", 59, "5", 7, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "09, 90, 19, 91, 29, 92, 39, 93, 49, 94, 59, 95, 69, 96, 79, 97, 89, 98, 99, 18, 81, 27, 72, 36, 63, 45, 54", "", ""], [101, "71, 73, 75, 77, 79", 3, "", "", "", 69, "6", 4, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""], [106, "91, 93, 95, 97, 99", 16, "", "", "", 58, "7", 9, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""], [98, "00, 02, 04, 06, 08", 1, "", "", "", 68, "8", 1, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""], [149, "20, 22, 24, 26, 28", 10, "", "", "", 92, "9", 32, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""], [140, "40, 42, 44, 46, 48", 40, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""], [138, "60, 62, 64, 66, 68", 11, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""], [138, "80, 82, 84, 86, 88", 22, "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""], ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""]];
+const head19=["Max", "Tên dàn", "Số con", "Chưa Ra", "Các số trong dàn", "", "", "", "Thứ hai", "BCD T5 · 3 ngày", "", "T2", "T3", "T4", "T5", "T6", "T7", "CN", "chạm(a+b G1CN)", "tong(a+b G1CN)", "tổng C(T3)", "tong(b+c)T3", "tong(c+d)T3", "C&D T5", "C&D T6", "Tổng (C+D) T6", "", "", "", "tong c T5", "Tổng e T2+a T3", "Tổng e T3+a T4", "Tổng e T4+a T5", "Tổng e T5+a T6", "Tổng e T6+a T7", "Tổng e CN+a T2", "Tổng d+e T2", "Tổng c+d T5", "Tổng d+e T5"];
+const special19="M\u00f9ng 4 nu\u00f4i t\u1ed5ng ( v\u00ed d\u1ee5 \u0111\u1ec1 45 nu\u00f4i T\u1ed5ng4 -9(t\u1eeb ng\u00e0y 4\u219210 c\u1ee7a th\u00e1ng \u0111\u00f3)";
+function change19(a,m){
+ const ch=a['chạm'],t=a['tính'],s=a['tổng'],g=a.Trang_tính5;
+ ch.h[3]='d+e(g1) ';ch.h[4]='b(g1) thứ 2';
+ ch.h.push(...ch.h.slice(69,76),'từ cột BY-CE là so tổng và bóng 2 số cuối của giải đặc biệt 7 ngày tiếp theo của ô đó. Nếu ko về tô vàng');
+ ch.colors[0].push(...Array(8).fill('BEDBED'));
+ ch.r.forEach((r,i)=>{
+ for(let j=0;j<7;j++){
+ let v=r[69+j],d=shift(r[68],j),p=Array.from({length:7},(_,n)=>m[shift(d,n+1)]?.[0]);
+ let miss=v!==''&&p.every(x=>x&&sumLast2(x)%5!==Number(v)%5);
+ r.push(v);ch.colors[i+1].push(miss?'FFFF00':j%2?'FCE4D6':'D9EAF7')
+ }
+ r.push('');ch.colors[i+1].push('FFFFFF')
+ });
+ const mix=(x,y)=>x.slice(0,49).concat(y.slice(0,41));
+ a['tổng+ Chạm']={h:mix(s.h,g.h),r:s.r.map((r,i)=>mix(r,g.r[i])),colors:s.colors.map((r,i)=>mix(r,g.colors[i]))};
+ delete a['tổng'];delete a.Trang_tính5;delete a['KQ tuần'];
+ const remap=r=>[...r.slice(0,3),...Array(11).fill(''),...r.slice(17,22),...Array(3).fill(''),r[25],r[26],'',...r.slice(29,44),'','','',r[47],...r.slice(50,59)];
+ t.h=t.h.slice(0,3).concat(Array(11).fill(''),head19,right19[0]);
+ t.r=t.r.map((r,i)=>remap(r).concat(right19[i+1]?.slice()||Array(28).fill('')));
+ t.colors=t.colors.map((r,i)=>remap(r).map(x=>x||'FFFFFF').concat(Array(28).fill(i%2?'E1F0FD':'EBF6E5')));
+ t.r[54][15]=special19;
+ let hist=Object.keys(m).sort((x,y)=>parseVNDate(y)-parseVNDate(x)).map(d=>m[d][0].slice(-2));
+ const nums=v=>[...new Set(String(v).match(/\b\d{2}\b/g)||[])].sort(),key=v=>nums(v).join(', ');
+ function calc(list,ref){
+ let keys=new Set(list),max=Number(ref)||0,n=0,gan=null;
+ for(let v of hist){if(keys.has(v)){if(gan===null)gan=n;n=0}else max=Math.max(max,++n)}
+ return [max,gan??n]
+ }
+ for(let i=0;i<26;i++){
+ let r=t.r[i];if(r[54])[r[53],r[55]]=calc(nums(r[54]),r[53]);
+ const pool=Array.from({length:100},(_,i)=>String(i).padStart(2,'0'));
+ if(i>=1&&i<=10){
+ [r[57],r[59]]=calc(pool.filter(x=>x.includes(r[58])),r[57]);
+ let d=r[62][1];[r[61],r[63]]=calc(pool.filter(x=>x.includes(d)||sumLast2(x)===+d),r[61]);
+ }
+ if(i>=12&&i<=21){
+ [r[59],r[61]]=calc(pool.filter(x=>sumLast2(x)===+r[60]),r[59]);
+ if(i<=16)[r[58],r[57]]=calc(pool.filter(x=>sumLast2(x)%5===i-12),r[58])
+ }
+ if(i>=1&&i<19){r.splice(65,16,...s.r[i].slice(61,77))}
+ }
+ const have=new Set(t.r.map(r=>key(r[18]))),source=[];
+ function add(v,name,ref,src){
+ let id=key(v);if(!id||have.has(id))return;
+ have.add(id);let arr=nums(v),[mx,gan]=calc(arr,ref);
+ if(!name||/^[A-Z]+\d+$/.test(name))name='Dàn '+arr.length+' số';
+ let row=Array(81).fill(''),colors=Array(81).fill('FFFFFF');
+ row.splice(14,5,mx,name,arr.length,gan,id);colors.fill(src.startsWith('Chi tiết')?'DCEAF8':'DFF2D5',14,19);
+ if(gan>=15)colors[17]='FFDC76';source.push([t.r.length+2,src]);t.r.push(row);t.colors.push(colors)
+ }
+ for(let k of ['Dàn','Dàn 50 kỳ','Tổng kết nuôi'])a[k].r.forEach((r,i)=>add(r[k==='Dàn 50 kỳ'?53:9],r[0],r[k==='Tổng kết nuôi'?3:2],k+' • dòng '+(i+2)));
+ t.r.slice(0,26).forEach((r,i)=>{for(let j of [54,78,79,80])add(r[j],'',0,'tính • dòng '+(i+2))});
+ a['Chi tiết bộ'].r.forEach((r,i)=>add(r[10],'',0,'Chi tiết bộ • '+r[0]+' • cột '+r[1]+' • '+r[4]));
+ const bo=a['bộ'],mint='DDF3E6',sky='DFECFF';
+ ch.colors[0].fill(mint,69,76);ch.colors[0].fill(sky,76,83);
+ ch.r.forEach((row,i)=>{
+ for(let j=0;j<7;j++){
+ let val=row[69+j],next=Array.from({length:7},(_,k)=>m[shift(row[68],j+k+1)]?.[0]?.slice(-2));
+ let full=val!==''&&next.every(Boolean);
+ ch.colors[i+1][69+j]=full&&!next.some(x=>x.includes(String(val)))?'FFFF00':mint;
+ ch.colors[i+1][76+j]=full&&!next.some(x=>sumLast2(x)%5===Number(val)%5)?'FFFF00':sky;
+ row[76+j]=val===''?'':fmt18(val);
+ }
+ });
+ bo.h.push(...bo.h.slice(4,12));bo.h.splice(4,8,'ĐB T2','ĐB T3','ĐB T4','ĐB T5','ĐB T6','ĐB T7','ĐB CN','Đủ kỳ');
+ bo.colors[0].push(...bo.colors[0].slice(4,12));bo.colors[0].fill('BDD7EE',4,12);
+ bo.r.forEach((row,i)=>{
+ let ns=Array.from({length:7},(_,j)=>m[shift(row[3],j)]?.[0]||'');
+ row.push(...row.slice(4,12));row.splice(4,8,...ns,ns.filter(Boolean).length+'/7');
+ let bg=bo.colors[i+1];bg.push(...bg.slice(4,12));bg.fill(i%2?'EFF6FF':'FFFFFF',4,11);bg[11]=ns.every(Boolean)?mint:'FFF2CC'
+ });
+ t.source19=source;
+ return a
+}
+function sheet14(m){return change19(old18(m),m)}
+</script><script>const archive10=/*DATA20*/{};</script><script>const pastel17=['#e4f1ff','#e8f7ed','#fff1d8','#f4ebff','#ffeaef','#dff6f6','#f5f6df','#efeaff','#fcebdd','#def2ff','#f7e9f2','#e3f6db','#e9eff6','#fff6cb','#e1f4ed'];
+function card17(name,info,badge,nums,i,flag='',label='số'){
+ return '<article class="card17 '+flag+'" style="--tint:'+pastel17[i%15]+'"><div><div><strong>'+name+'</strong><small>'+info+'</small></div><span>'+badge+'</span><button type="button" class="reveal17" aria-expanded="false" aria-label="Xem số '+name+'">Xem số ▾</button></div><p hidden><b>'+nums.length+' '+label+':</b> '+nums.join(', ')+'</p></article>'
+}
+function group17(title,desc,cards){
+ return '<section class="group17"><div class="cap"><h2>'+title+'</h2><small>'+cards.length+' mục</small></div><p>'+desc+'</p><div class="cards17">'+(cards.join('')||'Không có mục phù hợp.')+'</div></section>'
+}
+function match17(q,name,nums){return !q||(/^\d{2}$/.test(q)?nums.includes(q)||name==='Bộ '+q:name.toLowerCase().includes(q))}
+function pairs17(idx){
+ let r=book.KET_QUA.r[idx],gs=book['Ghép'].r,base=gs.findIndex(x=>x[0]===r[0]),cards=[];
+ for(let k=0;k<10;k++){
+ let p=r[k+1];if(!p)continue;
+ let nums=Array.from({length:100},(_,j)=>String(j).padStart(2,'0')).filter(n=>canForm2Digit(p,n));
+ let prior=base>=0?gs.slice(base+1).find(x=>x[13+k]!==''):null;
+ cards.push(card17('Cầu ghép '+book.KET_QUA.h[k+1],'('+p+')',prior?prior[13+k]+' ngày':'—',nums,k,'','số ghép'))
+ }
+ return group17('Cầu ghép · '+r[0],'Số ngày chưa khớp theo từng giải, tính đến ngày đang xem. Ghép hai vị trí khác nhau, giữ cả hai chiều và loại số trùng.',cards)
+}
+function watch17(q='',only=false){
+ let cards=[],fixed=[],last=book.KET_QUA.r[0][0];
+ for(let [i,r] of book['TK Bộ'].r.entries()){
+ let n=r[9].split(', '),ratio=r[2]?r[1]/r[2]:0;
+ if((only&&ratio<.9)||!match17(q,r[0],n))continue;
+ fixed.push(card17(r[0],'Chưa về '+r[1]+' kỳ · Max '+r[2],ratio>=1?'Chạm Max':ratio>=.9?'Gần Max':r[3],n,i,ratio>=1?'red17':ratio>=.9?'amber17':''))
+ }
+ for(let a of book['Chi tiết bộ'].r){
+ let age=Math.round((parseVNDate(last)-parseVNDate(a[0]))/86400000);
+ if(age<0||age>7||only&&age<5)continue;
+ let days=Array.from({length:age},(_,i)=>db16[shift(a[0],i+1)]?.slice(-2));
+ let seen=new Set();
+ for(let pair of a[4].split(' · ')){
+ let n=getBo8So(pair).split(', ').sort(),id=n.join(',');
+ if(seen.has(id)||days.some(d=>n.includes(d)))continue;
+ seen.add(id);
+ let i=book['TK Bộ'].r.findIndex(x=>x[9].split(', ').sort().join(',')===id);
+ let name=book['TK Bộ'].r[i]?.[0]||'Bộ '+pair;
+ if(!match17(q,name+' '+a[1],n))continue;
+ let missing=days.includes(undefined),flag=missing?'':age>=6?'red17':age===5?'amber17':'';
+ if(only&&missing)continue;
+ let badge=missing?'Thiếu kỳ':age===7?'Hết 7 ngày':age===6?'Còn 1 ngày':'Còn '+(7-age)+' ngày';
+ cards.push({age,html:card17(name+' · '+a[1]+' ('+pair+')',a[0].slice(0,5)+' → '+a[6].slice(0,5)+' · '+days.filter(Boolean).length+'/7',badge,n,Math.max(i,0),flag)})
+ }
+}
+ cards.sort((a,b)=>Number(b.age===6)-Number(a.age===6)||a.age-b.age);
+ let near=group17(only?'Cảnh báo bộ · '+last:'Bộ ghép chưa về · '+last,'Tính riêng từng bộ từ ngày sau ngày gốc. Cam còn 2 ngày. Đỏ còn 1 ngày hoặc vừa hết 7 ngày. Chữ sau tên bộ là cột gốc, số trong ngoặc là số ghép.',cards.map(x=>x.html));
+ let max=group17(only?'Bộ gần Max':'15 bộ · Gan và Max','Cam từ 90% Max lịch sử, đỏ khi chạm Max. Đây là mốc thống kê, không phải hạn về.',fixed);
+ return only?near+max:max+near
+}
+function weekly16(t,rows){
+ let grid=t.kind!=='week',touch=t.kind==='touch',names=['T2','T3','T4','T5','T6','T7','CN'];
+ let head='<th>Tuần từ</th>'+(grid?'<th>Sau T2<br>7 ngày</th>'+names.map((x,i)=>Array.from({length:5},(_,j)=>'<th>'+x+'<br>'+(i*5+j+1)+(j>2?' Đ':'')+'</th>').join('')).join(''):t.h.slice(1).map(x=>'<th>'+x+'</th>').join(''));
+ let body=rows.map(({r,i})=>{
+ let a='<td>'+r[0]+'</td>',b='',extra='';
+ for(let j=0;j<7;j++){
+ let d=shift(r[0],j),v=r[j+1],next=Array.from({length:7},(_,k)=>shift(d,k+1)).filter(x=>db16[x]);
+ let sums=next.map(x=>sumLast2(db16[x])),set=touch?new Set(next.flatMap(x=>db16[x].slice(-2).split('').map(Number))):new Set(sums);
+ let hint=next.map((x,k)=>x.slice(0,5)+' · '+db16[x].slice(-2)+' → tổng '+sums[k]).join(' / ')||'Chưa có kết quả';
+ if(grid){
+ if(!j)a+='<td>'+(next.length===7?'{'+[...set].sort().join(',')+'}':next.length+'/7')+'</td>';
+ for(let k=0;k<5;k++){
+ let yellow=v&&next.length===7&&!set.has(+v[k]);
+ b+='<td title="'+hint+'" class="'+(yellow?'miss':k>=3?'tail':'')+'">'+(v?'<sup>'+sumLast2(v)+'</sup>'+v[k]:'')+'</td>'
+ }
+ }else{
+ b+='<td>'+(v?'<small>'+d.slice(0,5)+'</small><strong>'+v+'</strong><small>Đề '+v.slice(-2)+' · Tổng '+sumLast2(v)+'</small>':'')+'</td>';
+ if([2,5,6].includes(j)){
+ let c=v?+v[2]:0,p=(c+5)%10,nums=Array.from({length:100},(_,n)=>String(n).padStart(2,'0')).filter(x=>sumLast2(x)%5===c%5);
+ let hit=sums.findIndex(x=>x===c||x===p),status=hit>=0?'Về '+next[hit].slice(0,5):next.length<7?next.length+'/7':'Chưa về';
+ extra+='<td title="'+hint+'" class="'+(t.colors[i+1][8+[2,5,6].indexOf(j)]==='FFFF00'?'miss':'pair16')+'">'+(v?fold15(fmt18(c),nums.join(', '))+'<small>'+status+'</small>':'')+'</td>'
+ }
+ }
+ }
+ return '<tr>'+a+b+extra+'</tr>'
+ }).join('');
+ return '<section class="sheet16 '+(grid?'digits16':'')+'"><div class="cap"><h2>'+t.title+'</h2><small>'+rows.length+' tuần</small></div><p>'+(grid?'Số đỏ nhỏ là tổng đuôi ĐB. Hai cột xám là đuôi ĐB. Vàng khi không trùng '+(touch?'chạm':'tổng')+' trong 7 ngày kế tiếp.':'BG–BI xét tổng chính và bóng trong 7 ngày sau T4, T7, CN. Bấm Xem số để xem 20 số. Vàng khi đủ 7 ngày mà cả hai tổng đều chưa về.')+'</p><div class="scroll"><table><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table></div></section>'
+}
+let db16;
+let day15=0;
+function fold15(name,list){
+ let nums=String(list||'').match(/\b\d{2}\b/g);
+ if(!nums)return name||'';
+ return '<button class="fold" aria-expanded="false" data-n="'+nums.join(' ')+'"><span>Xem số ▾</span> '+(name||'Xem dàn')+'</button>'
+}
+function detail15(e){
+ let btn=e.target.closest('.reveal17');
+ if(btn){
+ let open=btn.getAttribute('aria-expanded')!=='true';
+ btn.setAttribute('aria-expanded',String(open));btn.textContent=open?'Ẩn ▴':'Xem số ▾';
+ btn.setAttribute('aria-label',(open?'Ẩn ':'Xem số ')+btn.closest('article').querySelector('strong').textContent);
+ btn.closest('article').querySelector('p').hidden=!open;return
+ }
+ let b=e.target.closest('button.fold');if(!b)return;
+ let row=b.closest('tr'),next=row.nextElementSibling,was=b.getAttribute('aria-expanded')==='true';
+ if(next?.classList.contains('extra'))next.remove();
+ row.querySelectorAll('button.fold').forEach(x=>{x.setAttribute('aria-expanded','false');x.querySelector('span').textContent='Xem số ▾'});
+ if(was)return;
+ let ns=b.dataset.n.split(' ');b.setAttribute('aria-expanded','true');b.querySelector('span').textContent='Ẩn ▴';
+ row.insertAdjacentHTML('afterend','<tr class="extra"><td colspan="'+row.cells.length+'"><div><strong>'+ns.length+' số</strong>'+'<span class=plain18>'+ns.join(', ')+'</span>'+'</div></td></tr>')
+}
+function home15(){
+ let data=book.KET_QUA.r,r=data[day15],p=1;
+ let result=['Đặc biệt','Giải nhất','Giải nhì','Giải ba','Giải tư','Giải năm','Giải sáu','Giải bảy'].map((x,i)=>{
+ let n=[1,1,2,6,4,6,3,4][i],a=r.slice(p,p+n);p+=n;
+ return '<div class="award"><label>'+x+'</label><div style="--n:'+Math.min(n,4-(n===6?1:0))+'">'+a.map(v=>'<b>'+(v||'—')+'</b>').join('')+'</div></div>'
+ }).join('');
+ let tail=r[1].slice(-2),d=tail.split('').map(Number);
+ return '<div class="home"><section><div class="cap"><h2>Xổ số miền Bắc</h2><select aria-label="Ngày quay" id="date15">'+data.map((x,i)=>'<option value="'+i+'" '+(day15===i?'selected':'')+'>'+x[0]+'</option>').join('')+'</select></div>'+result+'<div class="strip">'+r[28]+' số &nbsp; · &nbsp; Đuôi '+tail+' &nbsp; · &nbsp; Tổng '+(d[0]+d[1])%10+' &nbsp; · &nbsp; Chạm '+[...new Set(d)].join(', ')+'</div></section><div><section><div class="cap"><h2>Tra cứu dàn đặc biệt</h2></div><div class="lookup"><p>Nhập các số hai chữ số, cách nhau bằng dấu phẩy hoặc khoảng trắng.</p><form id="try15"><input id="in15" placeholder="Ví dụ 00, 05, 50, 55" aria-label="Các số trong dàn"><button>Tính ngay</button></form><div id="out15">Tính đến '+data[0][0]+' trên toàn bộ lịch sử.</div></div></section>'+mini15()+'</div></div>'
+}
+function mini15(){
+ let a=track14(book).r.slice(0,7);
+ return '<section><div class="cap"><h2>Chưa về lâu nhất</h2><small>'+book.KET_QUA.r[0][0]+'</small></div><div class="scroll"><table><thead><tr><th>Tên dàn / nhóm</th><th>Ngày</th><th>Kỳ</th><th>Max</th></tr></thead><tbody>'+a.map(r=>'<tr><td>'+fold15(r[0],r[9])+'</td><td>'+r[1]+'</td><td class="hot">'+r[2]+'</td><td>'+r[3]+'</td></tr>').join('')+'</tbody></table></div><button id="all15">Xem Tổng kết nuôi →</button></section>'
+}
+function bind15(){
+ el('date15').onchange=e=>{day15=+e.target.value;draw()};
+ el('all15').onclick=()=>{active='Tổng kết';draw()};
+ el('try15').onsubmit=e=>{
+ e.preventDefault();let a=[...new Set(el('in15').value.trim().split(/[,;\s]+/))],o=el('out15');
+ if(a.some(x=>!/^\d{2}$/.test(x))){o.textContent='Mỗi số cần đủ hai chữ số.';return}
+ let max=0,gap=0,last='',gan=0;
+ for(let r of history15){if(a.includes(r[1].slice(-2))){if(!last){last=r[0];gan=gap}gap=0}else max=Math.max(max,++gap)}
+ o.textContent=a.length+' số · Chưa về '+(last?gan:gap)+' kỳ · Max '+max+' kỳ · Gần nhất '+(last||'chưa có')
+ }
+}
+function list15(t,rows){
+ let h=t.h,pairs=[];
+ h.forEach((x,k)=>{if(/^(Các số|Danh sách|Dàn số|S · Các số)/i.test(x))pairs.push([k,/^S ·/.test(x)?1:t.title==='Lịch tháng'?3:0])});
+ if(t.title==='Excel cũ · tổng')pairs=[[h.length-3,h.length-19],[h.length-2,h.length-16],[h.length-1,h.length-5]];
+ if(t.title==='Excel cũ · bộ')pairs=[[h.findIndex(x=>x.startsWith('AD ·')),h.findIndex(x=>x.startsWith('AA ·'))]];
+ let hide=k=>pairs.some(([l,n])=>l===k&&n>=0);
+ return panel(t.title,h.filter((_,k)=>!hide(k)),rows.map(({r,i})=>'<tr>'+r.map((v,k)=>{
+ if(hide(k))return '';let pair=pairs.find(x=>x[1]===k);
+ if(/^\d\(\d\)$/.test(String(v)))v='<span class="tot18" title="'+Array.from({length:100},(_,n)=>String(n).padStart(2,'0')).filter(x=>sumLast2(x)%5===+v[0]%5).join(', ')+'">'+v+'</span>';
+ else if(t.title==='Excel cũ · chạm'&&/^(BG|BH|BI) ·/.test(h[k])&&v!=='')v=fold15(v,Array.from({length:100},(_,n)=>String(n).padStart(2,'0')).filter(x=>sumLast2(x)%5===+v%5).join(', '));else if(pair&&pair[0]>=0)v=fold15(v,r[pair[0]]);
+ else if(typeof v==='string'&&/^(\d{2}, ){4,}\d{2}$/.test(v))v=fold15('Xem số',v);
+ return '<td style="background:#'+(t.bg?.[i]?.[k]||(i%2?'edf5fa':'ffffff'))+'">'+v+'</td>'
+ }).join('')+'</tr>'),colors[['Chạm','Tổng','Bộ','Dàn'].indexOf(active)]||'#bedbed',true)
+}
+const el=id=>document.getElementById(id), types=['TK Chạm','TK Tổng','TK Bộ','Dàn'],colors=['#a6d4fa','#bfe699','#ffc69c','#ffdf89'];
+let sections,current={},book,active='Trang chủ',history15;
+function use(m){book=tables(m,sourceXS);sections=sections11(book);
+ const orig=limit14(classic12(book),360);orig.KET_QUA.r=orig.KET_QUA.r.filter(r=>parseVNDate(r[0])>=parseVNDate(shift(orig.KET_QUA.r[0][0],-99)));
+ history15=Object.keys(m).sort((a,b)=>parseVNDate(b)-parseVNDate(a)).map(d=>[d,m[d][0]]);book.KET_QUA=orig.KET_QUA;day15=0;
+ let min=parseVNDate(shift(book.KET_QUA.r[0][0],-99));
+ for(let a of Object.values(sections))for(let v of a){
+ let keep=v.r.map((r,i)=>i).filter(i=>{let x=v.r[i][0];return !/^\d{2}\/\d{2}\/\d{4}$/.test(x)||parseVNDate(x)>=min});
+ v.r=keep.map(i=>v.r[i]);v.bg=keep.map(i=>v.bg[i])
+ }
+ for(let [key,sheet] of [['Chạm','chạm'],['Tổng','tổng'],['Bộ','bộ'],['Dàn','tính']]){
+ const b=orig[sheet];let cols=b.h.map((h,i)=>i).filter(i=>b.h[i]&&!(key==='Dàn'&&(i<17||i>21)));
+ if(key==='Tổng')cols=b.r[0].map((x,i)=>i).filter(i=>i===41||i>=42||i%6!==5);
+ let title=key==='Dàn'?'Excel cũ · R–V':'Excel cũ · '+sheet;
+ let tag=i=>i<26?String.fromCharCode(65+i):String.fromCharCode(64+Math.floor(i/26))+String.fromCharCode(65+i%26);
+ let headers=cols.map(i=>tag(i)+' · '+(key==='Tổng'?(i<41?book.tổng.h[i]:i>=49&&i<=51?b.h[i]:b.r[0][i]):b.h[i]));
+ sections[key].unshift({title,h:headers,r:b.r.map(r=>cols.map(i=>r[i])),bg:b.colors.slice(1).map(row=>cols.map(i=>row[i]))});
+ }
+ const tabs19=change19({...limit14(classic12(book),360),'Tổng kết nuôi':track14(book)},m),calc=tabs19['tính'];
+ function tag19(i){return i<26?String.fromCharCode(65+i):String.fromCharCode(64+Math.floor(i/26))+String.fromCharCode(65+i%26)}
+ function view19(t,title,cols,skip=0){
+ let idx=t.r.map((_,i)=>i).filter(i=>i>=skip&&cols.some(j=>t.r[i][j]!==''));return {title,h:cols.map(j=>tag19(j)+' · '+(t.h[j]||'')),r:idx.map(i=>cols.map(j=>t.r[i][j])),bg:idx.map(i=>cols.map(j=>t.colors[i+1][j]))}
+ }
+ let dan19=view19(calc,'Dàn · O–S',[14,15,16,17,18],1);
+ dan19.h.push('Dòng · Nguồn');let loc19=Object.fromEntries(calc.source19);
+ let ix=0;calc.r.forEach((r,i)=>{if(r[18])dan19.r[ix++].push((i+2)+' · '+(loc19[i+2]||'tính'))});
+ sections['Dàn'][0]=dan19;
+ sections['Tính']=[dan19,view19(calc,'Tính theo tuần',[22,23,...Array.from({length:28},(_,j)=>j+25).filter(j=>j<40||j>42)]),view19(calc,'Ghép số gốc',[0,1,2]),view19(calc,'BB–CC',Array.from({length:28},(_,i)=>53+i))];
+ let ch19=tabs19['chạm'];
+ sections['Bộ'][0]=view19(tabs19['bộ'],'Excel cũ · bộ',Array.from({length:34},(_,i)=>i).filter(i=>![1,2,18].includes(i)));
+ sections['Bộ'].splice(2,0,view19(tabs19['bộ'],'Đặc biệt tuần · E–L',[3,4,5,6,7,8,9,10,11]));
+ sections['Chạm'][0]=view19(ch19,'Excel cũ · chạm',Array.from({length:83},(_,i)=>i));
+ sections['Chạm'].splice(2,0,view19(ch19,'BR–BX và BY–CE',[68,...Array.from({length:14},(_,i)=>69+i)]));
+ let mix19=view19(tabs19['tổng+ Chạm'],'Tổng + Chạm',Array.from({length:90},(_,j)=>j).filter(j=>j<41?j%6!==5:j<49||(j-49)%6!==5),1);
+ mix19.h=mix19.h.map(h=>{let tag=h.split(' ')[0],j=Array.from({length:90},(_,i)=>i).find(i=>tag19(i)===tag);return tag+' · '+(j<41?'Tổng ':j>=49?'Chạm ':'')+(j===41?'Tuần từ':['T2','T3','T4','T5','T6','T7','CN'][j<41?Math.floor(j/6):j>=49?Math.floor((j-49)/6):j-42])});
+ sections['Tổng'][0]=mix19;sections['Chạm'].push(mix19);
+ db16=Object.fromEntries(history15);
+ const w=week16(orig['chạm']);
+ const week={...w,title:'Đặc biệt tuần',kind:'week'};
+ const g={...w,title:'35 cột tổng',kind:'sum'},c={...w,title:'35 cột chạm',kind:'touch'};
+ sections['Kết quả']=[week,{...book.KET_QUA,title:'27 số theo ngày'},g,c];
+ for(let key of ['Chạm','Tổng']){
+ sections[key]=sections[key].map(x=>x.title==='Đặc biệt tuần'?week:x.title==='35 cột tổng'?g:x.title==='35 cột chạm'?c:x)
+ }
+ let r=book.KET_QUA.r[0];el('period').textContent='Kỳ '+r[0]+'   •   ĐB';el('db').textContent=r[1];draw()}
+function panel(title,heads,rows,color,wide=false){
+return '<section class="'+(wide?'wide':'')+'" style="--color:'+color+'"><div class=title><h2>'+title+'</h2><small>'+rows.length+' dòng</small></div><div class=scroll><table><thead><tr>'+heads.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table>'+(rows.length?'':'<p class=empty>Không có kết quả phù hợp.</p>')+'</div></section>'}
+function draw(){
+ const query=el('q').value.trim().toLowerCase(),order=+el('sort').value;
+ el('nav').innerHTML=['Trang chủ','Kết quả','Tổng kết','Tính','Chạm','Tổng','Bộ','Dàn'].map(x=>'<button class="'+(x===active?'active':'')+'">'+(x==='Tổng kết'?'Tổng kết nuôi':x)+'</button>').join('');
+ el('tools').hidden=active==='Trang chủ';
+ if(active==='Trang chủ'){el('view').innerHTML=home15()+pairs17(day15);bind15();return}
+ let target=el('view');
+ if(active==='Tổng kết'){
+ const x=track14(book),rows=x.r.filter(r=>/^\d{2}$/.test(query)?r[9].split(', ').includes(query):r.join(' ').toLowerCase().includes(query));
+ if(order)rows.sort((a,b)=>b[order+1]-a[order+1]);
+ target.innerHTML=watch17(query,true)+panel('Tổng kết nuôi · '+book.KET_QUA.r[0][0],x.h.slice(0,9),rows.map(r=>'<tr>'+r.slice(0,9).map((v,i)=>'<td class="'+(i===2&&v>=15?'hot':i===6&&v>=2?'multi':'')+'">'+(i?v:fold15(v,r[9]))+'</td>').join('')+'</tr>'),'#a6d4fa',true);
+ }
+ else {
+ let groups=sections[active]||[{...book.KET_QUA,title:'Kết quả · 100 ngày gần nhất'}],j=current[active]||0,t=groups[j];
+ let tabs=groups.length===1?'':'<div class="sub">'+groups.map((v,i)=>'<button data-id="'+i+'" class="'+(j===i?'sel':'')+'">'+v.title+'</button>').join('')+'</div>';
+ let rows=t.r.map((r,i)=>({r,i})).filter(({r})=>{
+ if(!query)return true;if(t.title==='Dàn · O–S'&&/^\d{2}$/.test(query))return r[4].split(', ').includes(query);if(t.kind)return r.join(' ').toLowerCase().includes(query);
+ if(/^\d{2}$/.test(query)&&t.bg&&j===1&&active!=="Tính")return r[8].split(', ').includes(query);
+ return r.join(' ').toLowerCase().includes(query)
+ });
+ let canSort=active!=="Kết quả"&&active!=="Tính"&&j===1&&!!sections[active];
+ if(order&&canSort)rows.sort((x,y)=>y.r[3-order]-x.r[3-order]);
+ let guide=t.title==='Dàn · O–S'?'O là Max · P là tên dàn · Q là số con · R là số kỳ chưa ra · S là danh sách. Bấm Xem số để mở.':t.title.includes('BY–CE')?'Xanh lá xét chạm. Xanh dương xét tổng và bóng. Vàng khi đủ 7 ngày kế tiếp mà chưa về.':t.title==='Theo dõi 50 kỳ'?'Mỗi cột ngày cho biết số kỳ chưa về. 0 là có về hôm đó.':t.title==='Chi tiết ghép'?'Theo dõi 7 ngày sau ngày ghép. Dàn số đã loại trùng.':t.title==='27 số theo ngày'?'Kết quả gốc dùng để tính các bảng thống kê.':'';
+ target.innerHTML=tabs+(guide?'<p style="padding:8px 0 12px">'+guide+'</p>':'')+(active==='Bộ'&&j===0?watch17(query):t.title==='Ghép 10 giải'?pairs17(0):'')+(t.kind?weekly16(t,rows):list15(t,rows));
+ if(active==='Chạm'||active==='Bộ')target.querySelectorAll('th').forEach(cell=>{let col=cell.textContent.split(' · ')[0];if(active==='Chạm'&&/^(B[R-Z]|C[A-E])$/.test(col)){cell.style.background=/^B[R-X]$/.test(col)?'#DDF3E6':'#DFECFF';cell.style.color='#153344'}});
+ target.querySelectorAll('[data-id]').forEach(btn=>btn.onclick=()=>{current[active]=+btn.dataset.id;el('q').value='';draw()})
+ }
+ el('sort').disabled=(active!=='Tổng kết'&&current[active]!==1)||!['Tổng kết','Chạm','Tổng','Bộ','Dàn'].includes(active)
+}
+el('nav').onclick=e=>{if(e.target.tagName==='BUTTON'){active=e.target.textContent.replace("Tổng kết nuôi","Tổng kết");current[active]=active==='Chạm'?2:0;el('q').value='';draw()}};
+el('q').oninput=draw;el('sort').onchange=draw;el('clear').onclick=()=>{el('q').value='';el('sort').value='0';draw()};
+el('file').onchange=async e=>{try{
+ let lines=(await e.target.files[0].text()).trim().split(/\r?\n/),m={...archive10};
+ if(!lines[0].includes('ĐB')||lines.length<2)throw Error();
+ for(let line of lines.slice(1)){let r=line.replace(/"/g,'').split(/[,;]/);if(r.length<28)throw Error();let nums=r.slice(1,28);while(nums.length&&!nums.at(-1))nums.pop();if(!nums.length)throw Error();merge(m,r[0],nums)}
+ use(m);localStorage.setItem('xsmb10',JSON.stringify(m));el('msg').textContent='Đã nhập CSV'
+ }catch{el('msg').textContent='Kiểm tra CSV, ngày và các số trùng kỳ.'}e.target.value=''};
+el('reset').onclick=()=>{localStorage.removeItem('xsmb10');use(archive10);el('msg').textContent=''};
+try{use({...JSON.parse(localStorage.getItem('xsmb10')),...archive10})}catch{use(archive10)}
+
+el('view').onclick=detail15;
+</script></html>
